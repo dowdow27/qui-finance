@@ -33777,6 +33777,7 @@
 "RK"
 ],
 "25.423": [
+"SGK",
 "SPK"
 ],
 "25.424": [
@@ -34936,8 +34937,50 @@
 "26.2084": [
 "SGK"
 ],
+"26.2085": [
+"SPK"
+],
+"26.2086": [
+"KVF"
+],
+"26.2087": [
+"KVF"
+],
+"26.2088": [
+"SGK"
+],
+"26.2089": [
+"WBK"
+],
 "26.209": [
 "GK"
+],
+"26.2090": [
+"WAK"
+],
+"26.2091": [
+"SGK"
+],
+"26.2092": [
+"SGK"
+],
+"26.2093": [
+"SPK"
+],
+"26.2094": [
+"SGK"
+],
+"26.2095": [
+"UREK"
+],
+"26.2096": [
+"KVF"
+],
+"26.2097": [
+"WAK"
+],
+"26.2098": [
+"SPK"
 ],
 "26.210": [
 "GK"
@@ -35832,331 +35875,331 @@
 "canton": "AG",
 "groupe": "V",
 "nom": "Christoph Riner",
-"vu": 39015
+"vu": 39176
 },
 "10803": {
 "canton": "GE",
 "groupe": "RL",
 "nom": "Cyril Aellen",
-"vu": 39015
+"vu": 39176
 },
 "10804": {
 "canton": "ZH",
 "groupe": "RL",
 "nom": "Bettina Balmer",
-"vu": 39015
+"vu": 39176
 },
 "10806": {
 "canton": "TG",
 "groupe": "RL",
 "nom": "Kris Vietze",
-"vu": 39015
+"vu": 39176
 },
 "10807": {
 "canton": "TI",
 "groupe": "RL",
 "nom": "Simone Gianini",
-"vu": 39015
+"vu": 39176
 },
 "10808": {
 "canton": "SZ",
 "groupe": "RL",
 "nom": "Heinz Theiler",
-"vu": 39015
+"vu": 39176
 },
 "10809": {
 "canton": "FR",
 "groupe": "RL",
 "nom": "Nadine Gobet",
-"vu": 39015
+"vu": 39176
 },
 "10810": {
 "canton": "SO",
 "groupe": "RL",
 "nom": "Simon Michel",
-"vu": 39015
+"vu": 39176
 },
 "10811": {
 "canton": "BE",
 "groupe": "M-E",
 "nom": "Reto Nause",
-"vu": 39015
+"vu": 39176
 },
 "10812": {
 "canton": "ZH",
 "groupe": "S",
 "nom": "Islam Alijaj",
-"vu": 39015
+"vu": 39176
 },
 "10813": {
 "canton": "AG",
 "groupe": "S",
 "nom": "Simona Brizzi",
-"vu": 39015
+"vu": 39176
 },
 "10814": {
 "canton": "LU",
 "groupe": "M-E",
 "nom": "Pius Kaufmann",
-"vu": 39015
+"vu": 39176
 },
 "10815": {
 "canton": "NW",
 "groupe": "M-E",
 "nom": "Regina Durrer-Knobel",
-"vu": 39015
+"vu": 39176
 },
 "10816": {
 "canton": "SZ",
 "groupe": "M-E",
 "nom": "Dominik Blunschy",
-"vu": 39015
+"vu": 39176
 },
 "10817": {
 "canton": "VD",
 "groupe": "M-E",
 "nom": "Isabelle Chappuis",
-"vu": 39015
+"vu": 39176
 },
 "10818": {
 "canton": "ZH",
 "groupe": "M-E",
 "nom": "Nicole Barandun",
-"vu": 39015
+"vu": 39176
 },
 "10819": {
 "canton": "ZH",
 "groupe": "M-E",
 "nom": "Yvonne Bürgin",
-"vu": 39015
+"vu": 39176
 },
 "10820": {
 "canton": "VD",
 "groupe": "S",
 "nom": "Jessica Jaccoud",
-"vu": 39015
+"vu": 39176
 },
 "10821": {
 "canton": "LU",
 "groupe": "S",
 "nom": "David Roth",
-"vu": 39015
+"vu": 39176
 },
 "10822": {
 "canton": "BE",
 "groupe": "S",
 "nom": "Ursula Zybach",
-"vu": 39015
+"vu": 39176
 },
 "10823": {
 "canton": "GE",
 "groupe": "S",
 "nom": "Estelle Revaz",
-"vu": 39015
+"vu": 39176
 },
 "10824": {
 "canton": "ZH",
 "groupe": "S",
 "nom": "Anna Rosenwasser",
-"vu": 39015
+"vu": 39176
 },
 "10825": {
 "canton": "VD",
 "groupe": "S",
 "nom": "Brenda Tuosto",
-"vu": 39015
+"vu": 39176
 },
 "10826": {
 "canton": "TG",
 "groupe": "S",
 "nom": "Nina Schläfli",
-"vu": 39015
+"vu": 39176
 },
 "10827": {
 "canton": "VD",
 "groupe": "S",
 "nom": "Jean Tschopp",
-"vu": 39015
+"vu": 39176
 },
 "10828": {
 "canton": "LU",
 "groupe": "S",
 "nom": "Hasan Candan",
-"vu": 39015
+"vu": 39176
 },
 "10829": {
 "canton": "NE",
 "groupe": "S",
 "nom": "Martine Docourt",
-"vu": 39015
+"vu": 39176
 },
 "10830": {
 "canton": "BE",
 "groupe": "V",
 "nom": "Katja Stettler-Riem",
-"vu": 39015
+"vu": 39176
 },
 "10831": {
 "canton": "ZH",
 "groupe": "V",
 "nom": "Martin Hübscher",
-"vu": 39015
+"vu": 39176
 },
 "10832": {
 "canton": "BE",
 "groupe": "V",
 "nom": "Thomas Knutti",
-"vu": 39015
+"vu": 39176
 },
 "10833": {
 "canton": "ZH",
 "groupe": "V",
 "nom": "Nina Fehr Düsel",
-"vu": 39015
+"vu": 39176
 },
 "10834": {
 "canton": "BE",
 "groupe": "V",
 "nom": "Ernst Wandfluh",
-"vu": 39015
+"vu": 39176
 },
 "10835": {
 "canton": "VD",
 "groupe": "V",
 "nom": "Sylvain Freymond",
-"vu": 39015
+"vu": 39176
 },
 "10836": {
 "canton": "FR",
 "groupe": "V",
 "nom": "Nicolas Kolly",
-"vu": 39015
+"vu": 39176
 },
 "10838": {
 "canton": "ZH",
 "groupe": "V",
 "nom": "Erich Vontobel",
-"vu": 39015
+"vu": 39176
 },
 "10840": {
 "canton": "VD",
 "groupe": "V",
 "nom": "Yvan Pahud",
-"vu": 39015
+"vu": 39176
 },
 "10841": {
 "canton": "GL",
 "groupe": "V",
 "nom": "Markus Schnyder",
-"vu": 39015
+"vu": 39176
 },
 "10842": {
 "canton": "TI",
 "groupe": "V",
 "nom": "Paolo Pamini",
-"vu": 39015
+"vu": 39176
 },
 "10843": {
 "canton": "TG",
 "groupe": "V",
 "nom": "Pascal Schmid",
-"vu": 39015
+"vu": 39176
 },
 "10844": {
 "canton": "GR",
 "groupe": "V",
 "nom": "Roman Hug",
-"vu": 39015
+"vu": 39176
 },
 "10845": {
 "canton": "SZ",
 "groupe": "V",
 "nom": "Roman Bürgi",
-"vu": 39015
+"vu": 39176
 },
 "10846": {
 "canton": "SO",
 "groupe": "V",
 "nom": "Rémy Wyssmann",
-"vu": 39015
+"vu": 39176
 },
 "10847": {
 "canton": "JU",
 "groupe": "V",
 "nom": "Thomas Stettler",
-"vu": 39015
+"vu": 39176
 },
 "10848": {
 "canton": "SG",
 "groupe": "V",
 "nom": "Walter Gartmann",
-"vu": 39015
+"vu": 39176
 },
 "10849": {
 "canton": "LU",
 "groupe": "V",
 "nom": "Vroni Thalmann-Bieri",
-"vu": 39015
+"vu": 39176
 },
 "10850": {
 "canton": "NE",
 "groupe": "V",
 "nom": "Didier Calame",
-"vu": 39015
+"vu": 39176
 },
 "10851": {
 "canton": "BE",
 "groupe": "S",
 "nom": "Andrea Zryd",
-"vu": 39015
+"vu": 39176
 },
 "10852": {
 "canton": "BE",
 "groupe": "V",
 "nom": "Hans Jörg Rüegsegger",
-"vu": 39015
+"vu": 39176
 },
 "1109": {
 "canton": "ZG",
 "groupe": "M-E",
 "nom": "Gerhard Pfister",
-"vu": 39015
+"vu": 39176
 },
 "1138": {
 "canton": "ZH",
 "groupe": "GL",
 "nom": "Martin Bäumle",
-"vu": 39015
+"vu": 39176
 },
 "11404": {
 "canton": "GE",
 "groupe": "V",
 "nom": "Daniel Sormanni",
-"vu": 39015
+"vu": 39176
 },
 "11505": {
 "canton": "TI",
 "groupe": "M-E",
 "nom": "Giorgio Fonio",
-"vu": 39015
+"vu": 39176
 },
 "11506": {
 "canton": "SO",
 "groupe": "S",
 "nom": "Farah Rumy",
-"vu": 39015
+"vu": 39176
 },
 "11507": {
 "canton": "ZH",
 "groupe": "GL",
 "nom": "Patrick Hässig",
-"vu": 39015
+"vu": 39176
 },
 "11508": {
 "canton": "AG",
 "groupe": "M-E",
 "nom": "Maya Bally",
-"vu": 39015
+"vu": 39176
 },
 "1279": {
 "canton": "VD",
@@ -36168,109 +36211,115 @@
 "canton": "SH",
 "groupe": "S",
 "nom": "Linda De Ventura",
-"vu": 39015
+"vu": 39176
 },
 "14803": {
 "canton": "AG",
 "groupe": "V",
 "nom": "Christian Glur",
-"vu": 39015
+"vu": 39176
 },
 "14809": {
 "canton": "BE",
 "groupe": "S",
 "nom": "Ueli Schmezer",
-"vu": 39015
+"vu": 39176
 },
 "14810": {
 "canton": "BE",
 "groupe": "GL",
 "nom": "Fabienne Stämpfli",
-"vu": 39015
+"vu": 39176
 },
 "15004": {
 "canton": "VD",
 "groupe": "S",
 "nom": "Benoît Gaillard",
-"vu": 39015
+"vu": 39176
 },
 "15304": {
 "canton": "NE",
 "groupe": "G",
 "nom": "Clarence Chollet",
-"vu": 39015
+"vu": 39176
 },
 "16109": {
 "canton": "GE",
 "groupe": "G",
 "nom": "Rudi Berli",
-"vu": 39015
+"vu": 39176
 },
 "16706": {
 "canton": "AR",
 "groupe": "V",
 "nom": "Edgar Bischof",
-"vu": 39015
+"vu": 39176
 },
 "16804": {
 "canton": "SO",
 "groupe": "G",
 "nom": "Laura Gantenbein",
-"vu": 39015
+"vu": 39176
 },
 "16902": {
 "canton": "SG",
 "groupe": "S",
 "nom": "Arbër Bullakaj",
-"vu": 39015
+"vu": 39176
 },
 "16905": {
 "canton": "JU",
 "groupe": "S",
 "nom": "Loïc Dobler",
-"vu": 39015
+"vu": 39176
 },
 "17101": {
 "canton": "AG",
 "groupe": "GL",
 "nom": "Barbara Portmann",
-"vu": 39015
+"vu": 39176
 },
 "17201": {
 "canton": "BL",
 "groupe": "S",
 "nom": "Miriam Locher",
-"vu": 39015
+"vu": 39176
 },
 "17301": {
 "canton": "ZH",
 "groupe": "S",
 "nom": "Michèle Dünki-Bättig",
-"vu": 39015
+"vu": 39176
 },
 "17401": {
 "canton": "ZH",
 "groupe": "G",
 "nom": "Anna-Béatrice Schmaltz",
-"vu": 39015
+"vu": 39176
 },
 "17404": {
 "canton": "BE",
 "groupe": "G",
 "nom": "Andrea de Meuron",
-"vu": 39015
+"vu": 39176
 },
 "18110": {
 "canton": "TI",
 "groupe": "V",
 "nom": "Roberta Soldati",
-"vu": 39015
+"vu": 39176
 },
 "18118": {
 "canton": "GR",
 "groupe": "RL",
 "nom": "Christian Rathgeb",
-"vu": 39015
+"vu": 39176
+},
+"18120": {
+"canton": "AG",
+"groupe": "RL",
+"nom": "Adrian Schoop",
+"vu": 39176
 },
 "3882": {
 "canton": "ZH",
@@ -36288,7 +36337,7 @@
 "canton": "SH",
 "groupe": "V",
 "nom": "Thomas Hurter",
-"vu": 39015
+"vu": 39176
 },
 "3899": {
 "canton": "BL",
@@ -36300,37 +36349,37 @@
 "canton": "SG",
 "groupe": "V",
 "nom": "Lukas Reimann",
-"vu": 39015
+"vu": 39176
 },
 "3912": {
 "canton": "BE",
 "groupe": "RL",
 "nom": "Christian Wasserfallen",
-"vu": 39015
+"vu": 39176
 },
 "3999": {
 "canton": "ZH",
 "groupe": "G",
 "nom": "Katharina Prelicz-Huber",
-"vu": 39015
+"vu": 39176
 },
 "4025": {
 "canton": "SG",
 "groupe": "V",
 "nom": "Roland Rino Büchel",
-"vu": 39015
+"vu": 39176
 },
 "4040": {
 "canton": "BL",
 "groupe": "M-E",
 "nom": "Elisabeth Schneider-Schneiter",
-"vu": 39015
+"vu": 39176
 },
 "4046": {
 "canton": "TI",
 "groupe": "V",
 "nom": "Lorenzo Quadri",
-"vu": 39015
+"vu": 39176
 },
 "4049": {
 "canton": "BE",
@@ -36342,31 +36391,31 @@
 "canton": "BL",
 "groupe": "V",
 "nom": "Thomas de Courten",
-"vu": 39015
+"vu": 39176
 },
 "4052": {
 "canton": "SG",
 "groupe": "M-E",
 "nom": "Markus Ritter",
-"vu": 39015
+"vu": 39176
 },
 "4053": {
 "canton": "ZG",
 "groupe": "V",
 "nom": "Thomas Aeschi",
-"vu": 39015
+"vu": 39176
 },
 "4057": {
 "canton": "AG",
 "groupe": "S",
 "nom": "Cédric Wermuth",
-"vu": 39015
+"vu": 39176
 },
 "4058": {
 "canton": "ZH",
 "groupe": "S",
 "nom": "Jacqueline Badran",
-"vu": 39015
+"vu": 39176
 },
 "4059": {
 "canton": "AG",
@@ -36378,25 +36427,25 @@
 "canton": "BL",
 "groupe": "RL",
 "nom": "Daniela Schneeberger",
-"vu": 39015
+"vu": 39176
 },
 "4063": {
 "canton": "SO",
 "groupe": "M-E",
 "nom": "Stefan Müller-Altermatt",
-"vu": 39015
+"vu": 39176
 },
 "4065": {
 "canton": "BE",
 "groupe": "V",
 "nom": "Nadja Umbricht Pieren",
-"vu": 39015
+"vu": 39176
 },
 "4070": {
 "canton": "GR",
 "groupe": "M-E",
 "nom": "Martin Candinas",
-"vu": 39015
+"vu": 39176
 },
 "4074": {
 "canton": "JU",
@@ -36408,19 +36457,19 @@
 "canton": "VD",
 "groupe": "RL",
 "nom": "Olivier Feller",
-"vu": 39015
+"vu": 39176
 },
 "4083": {
 "canton": "BE",
 "groupe": "GL",
 "nom": "Jürg Grossen",
-"vu": 39015
+"vu": 39176
 },
 "4090": {
 "canton": "GE",
 "groupe": "V",
 "nom": "Céline Amaudruz",
-"vu": 39015
+"vu": 39176
 },
 "4093": {
 "canton": "ZH",
@@ -36432,55 +36481,55 @@
 "canton": "BE",
 "groupe": "M-E",
 "nom": "Lorenz Hess",
-"vu": 39015
+"vu": 39176
 },
 "4097": {
 "canton": "LU",
 "groupe": "M-E",
 "nom": "Leo Müller",
-"vu": 39015
+"vu": 39176
 },
 "4101": {
 "canton": "FR",
 "groupe": "M-E",
 "nom": "Christine Bulliard-Marbach",
-"vu": 39015
+"vu": 39176
 },
 "4102": {
 "canton": "BE",
 "groupe": "GL",
 "nom": "Kathrin Bertschy",
-"vu": 39015
+"vu": 39176
 },
 "4109": {
 "canton": "FR",
 "groupe": "S",
 "nom": "Valérie Piller Carrard",
-"vu": 39015
+"vu": 39176
 },
 "4118": {
 "canton": "TG",
 "groupe": "M-E",
 "nom": "Christian Lohr",
-"vu": 39015
+"vu": 39176
 },
 "4121": {
 "canton": "SG",
 "groupe": "S",
 "nom": "Barbara Gysi",
-"vu": 39015
+"vu": 39176
 },
 "4124": {
 "canton": "LU",
 "groupe": "RL",
 "nom": "Peter Schilliger",
-"vu": 39015
+"vu": 39176
 },
 "4125": {
 "canton": "ZH",
 "groupe": "V",
 "nom": "Gregor Rutz",
-"vu": 39015
+"vu": 39176
 },
 "4128": {
 "canton": "BE",
@@ -36492,7 +36541,7 @@
 "canton": "BE",
 "groupe": "S",
 "nom": "Nadine Masshardt",
-"vu": 39015
+"vu": 39176
 },
 "4131": {
 "canton": "SG",
@@ -36510,121 +36559,121 @@
 "canton": "GE",
 "groupe": "V",
 "nom": "Roger Golay",
-"vu": 39015
+"vu": 39176
 },
 "4141": {
 "canton": "ZH",
 "groupe": "RL",
 "nom": "Hans-Peter Portmann",
-"vu": 39015
+"vu": 39176
 },
 "4142": {
 "canton": "ZH",
 "groupe": "RL",
 "nom": "Beat Walti",
-"vu": 39015
+"vu": 39176
 },
 "4144": {
 "canton": "ZH",
 "groupe": "V",
 "nom": "Thomas Matter",
-"vu": 39015
+"vu": 39176
 },
 "4154": {
 "canton": "VS",
 "groupe": "V",
 "nom": "Jean-Luc Addor",
-"vu": 39015
+"vu": 39176
 },
 "4156": {
 "canton": "VD",
 "groupe": "FRAKTIONSLOS",
 "nom": "Michaël Buffat",
-"vu": 39015
+"vu": 39176
 },
 "4157": {
 "canton": "BE",
 "groupe": "V",
 "nom": "Manfred Bühler",
-"vu": 39015
+"vu": 39176
 },
 "4158": {
 "canton": "AG",
 "groupe": "V",
 "nom": "Thomas Burgherr",
-"vu": 39015
+"vu": 39176
 },
 "4160": {
 "canton": "SZ",
 "groupe": "V",
 "nom": "Marcel Dettling",
-"vu": 39015
+"vu": 39176
 },
 "4161": {
 "canton": "AG",
 "groupe": "V",
 "nom": "Andreas Glarner",
-"vu": 39015
+"vu": 39176
 },
 "4162": {
 "canton": "LU",
 "groupe": "V",
 "nom": "Franz Grüter",
-"vu": 39015
+"vu": 39176
 },
 "4163": {
 "canton": "BE",
 "groupe": "V",
 "nom": "Erich Hess",
-"vu": 39015
+"vu": 39176
 },
 "4164": {
 "canton": "SO",
 "groupe": "V",
 "nom": "Christian Imark",
-"vu": 39015
+"vu": 39176
 },
 "4167": {
 "canton": "GR",
 "groupe": "V",
 "nom": "Magdalena Martullo-Blocher",
-"vu": 39015
+"vu": 39176
 },
 "4168": {
 "canton": "VD",
 "groupe": "V",
 "nom": "Jacques Nicolet",
-"vu": 39015
+"vu": 39176
 },
 "4169": {
 "canton": "FR",
 "groupe": "V",
 "nom": "Pierre-André Page",
-"vu": 39015
+"vu": 39176
 },
 "4173": {
 "canton": "BL",
 "groupe": "V",
 "nom": "Sandra Sollberger",
-"vu": 39015
+"vu": 39176
 },
 "4174": {
 "canton": "ZH",
 "groupe": "V",
 "nom": "Barbara Steinemann",
-"vu": 39015
+"vu": 39176
 },
 "4175": {
 "canton": "ZH",
 "groupe": "V",
 "nom": "Mauro Tuena",
-"vu": 39015
+"vu": 39176
 },
 "4177": {
 "canton": "ZH",
 "groupe": "V",
 "nom": "Bruno Walliser",
-"vu": 39015
+"vu": 39176
 },
 "4179": {
 "canton": "AR",
@@ -36636,169 +36685,169 @@
 "canton": "BS",
 "groupe": "G",
 "nom": "Sibel Arslan",
-"vu": 39015
+"vu": 39176
 },
 "4190": {
 "canton": "SG",
 "groupe": "RL",
 "nom": "Marcel Dobler",
-"vu": 39015
+"vu": 39176
 },
 "4193": {
 "canton": "VS",
 "groupe": "RL",
 "nom": "Philippe Nantermod",
-"vu": 39015
+"vu": 39176
 },
 "4194": {
 "canton": "VD",
 "groupe": "RL",
 "nom": "Laurent Wehrli",
-"vu": 39015
+"vu": 39176
 },
 "4195": {
 "canton": "GE",
 "groupe": "S",
 "nom": "Laurence Fehlmann Rielle",
-"vu": 39015
+"vu": 39176
 },
 "4197": {
 "canton": "ZH",
 "groupe": "S",
 "nom": "Min Li Marti",
-"vu": 39015
+"vu": 39176
 },
 "4198": {
 "canton": "ZH",
 "groupe": "S",
 "nom": "Mattea Meyer",
-"vu": 39015
+"vu": 39176
 },
 "4199": {
 "canton": "ZH",
 "groupe": "S",
 "nom": "Priska Seiler Graf",
-"vu": 39015
+"vu": 39176
 },
 "4202": {
 "canton": "ZH",
 "groupe": "RL",
 "nom": "Regine Sauter",
-"vu": 39015
+"vu": 39176
 },
 "4208": {
 "canton": "AG",
 "groupe": "GL",
 "nom": "Matthias Samuel Jauslin",
-"vu": 39015
+"vu": 39176
 },
 "4213": {
 "canton": "VD",
 "groupe": "S",
 "nom": "Samuel Bendahan",
-"vu": 39015
+"vu": 39176
 },
 "4214": {
 "canton": "ZH",
 "groupe": "M-E",
 "nom": "Niklaus-Samuel Gugger",
-"vu": 39015
+"vu": 39176
 },
 "4216": {
 "canton": "TG",
 "groupe": "V",
 "nom": "Diana Gutjahr",
-"vu": 39015
+"vu": 39176
 },
 "4218": {
 "canton": "AG",
 "groupe": "G",
 "nom": "Irène Kälin",
-"vu": 39015
+"vu": 39176
 },
 "4219": {
 "canton": "VD",
 "groupe": "S",
 "nom": "Brigitte Crottaz",
-"vu": 39015
+"vu": 39176
 },
 "4220": {
 "canton": "VS",
 "groupe": "M-E",
 "nom": "Benjamin Roduit",
-"vu": 39015
+"vu": 39176
 },
 "4221": {
 "canton": "LU",
 "groupe": "G",
 "nom": "Michael Töngi",
-"vu": 39015
+"vu": 39176
 },
 "4222": {
 "canton": "SG",
 "groupe": "M-E",
 "nom": "Nicolò Paganini",
-"vu": 39015
+"vu": 39176
 },
 "4223": {
 "canton": "ZH",
 "groupe": "S",
 "nom": "Fabian Molina",
-"vu": 39015
+"vu": 39176
 },
 "4225": {
 "canton": "ZH",
 "groupe": "M-E",
 "nom": "Philipp Kutter",
-"vu": 39015
+"vu": 39176
 },
 "4228": {
 "canton": "BL",
 "groupe": "S",
 "nom": "Samira Marti",
-"vu": 39015
+"vu": 39176
 },
 "4229": {
 "canton": "SG",
 "groupe": "V",
 "nom": "Mike Egger",
-"vu": 39015
+"vu": 39176
 },
 "4230": {
 "canton": "VS",
 "groupe": "M-E",
 "nom": "Philipp Matthias Bregy",
-"vu": 39015
+"vu": 39176
 },
 "4234": {
 "canton": "ZH",
 "groupe": "V",
 "nom": "Therese Schläpfer",
-"vu": 39015
+"vu": 39176
 },
 "4236": {
 "canton": "ZH",
 "groupe": "V",
 "nom": "Martin Haab",
-"vu": 39015
+"vu": 39176
 },
 "4245": {
 "canton": "FR",
 "groupe": "G",
 "nom": "Gerhard Andrey",
-"vu": 39015
+"vu": 39176
 },
 "4246": {
 "canton": "BE",
 "groupe": "G",
 "nom": "Christine Badertscher",
-"vu": 39015
+"vu": 39176
 },
 "4247": {
 "canton": "BE",
 "groupe": "G",
 "nom": "Kilian Baumann",
-"vu": 39015
+"vu": 39176
 },
 "4250": {
 "canton": "AG",
@@ -36810,43 +36859,43 @@
 "canton": "BS",
 "groupe": "GL",
 "nom": "Katja Christ",
-"vu": 39015
+"vu": 39176
 },
 "4253": {
 "canton": "VS",
 "groupe": "G",
 "nom": "Christophe Clivaz",
-"vu": 39015
+"vu": 39176
 },
 "4254": {
 "canton": "NE",
 "groupe": "RL",
 "nom": "Damien Cottier",
-"vu": 39015
+"vu": 39176
 },
 "4255": {
 "canton": "GE",
 "groupe": "S",
 "nom": "Christian Dandrès",
-"vu": 39015
+"vu": 39176
 },
 "4256": {
 "canton": "GE",
 "groupe": "RL",
 "nom": "Simone de Montmollin",
-"vu": 39015
+"vu": 39176
 },
 "4257": {
 "canton": "VD",
 "groupe": "RL",
 "nom": "Jacqueline de Quattro",
-"vu": 39015
+"vu": 39176
 },
 "4259": {
 "canton": "TI",
 "groupe": "RL",
 "nom": "Alex Farinelli",
-"vu": 39015
+"vu": 39176
 },
 "4260": {
 "canton": "NE",
@@ -36858,13 +36907,13 @@
 "canton": "BE",
 "groupe": "S",
 "nom": "Tamara Funiciello",
-"vu": 39015
+"vu": 39176
 },
 "4263": {
 "canton": "BE",
 "groupe": "V",
 "nom": "Andreas Gafner",
-"vu": 39015
+"vu": 39176
 },
 "4265": {
 "canton": "GR",
@@ -36876,37 +36925,37 @@
 "canton": "AG",
 "groupe": "V",
 "nom": "Benjamin Giezendanner",
-"vu": 39015
+"vu": 39176
 },
 "4267": {
 "canton": "ZH",
 "groupe": "GL",
 "nom": "Corina Gredig",
-"vu": 39015
+"vu": 39176
 },
 "4268": {
 "canton": "TI",
 "groupe": "G",
 "nom": "Greta Gysin",
-"vu": 39015
+"vu": 39176
 },
 "4271": {
 "canton": "VS",
 "groupe": "M-E",
 "nom": "Sidney Kamerzin",
-"vu": 39015
+"vu": 39176
 },
 "4272": {
 "canton": "GE",
 "groupe": "G",
 "nom": "Delphine Klopfenstein Broggini",
-"vu": 39015
+"vu": 39176
 },
 "4275": {
 "canton": "GE",
 "groupe": "M-E",
 "nom": "Vincent Maitre",
-"vu": 39015
+"vu": 39176
 },
 "4277": {
 "canton": "BE",
@@ -36918,91 +36967,91 @@
 "canton": "VD",
 "groupe": "G",
 "nom": "Sophie Michaud Gigon",
-"vu": 39015
+"vu": 39176
 },
 "4280": {
 "canton": "VD",
 "groupe": "G",
 "nom": "Léonore Porchet",
-"vu": 39015
+"vu": 39176
 },
 "4281": {
 "canton": "GR",
 "groupe": "S",
 "nom": "Jon Pult",
-"vu": 39015
+"vu": 39176
 },
 "4282": {
 "canton": "AI",
 "groupe": "M-E",
 "nom": "Thomas Rechsteiner",
-"vu": 39015
+"vu": 39176
 },
 "4284": {
 "canton": "FR",
 "groupe": "M-E",
 "nom": "Marie-France Roth Pasquier",
-"vu": 39015
+"vu": 39176
 },
 "4285": {
 "canton": "OW",
 "groupe": "V",
 "nom": "Monika Rüegger",
-"vu": 39015
+"vu": 39176
 },
 "4286": {
 "canton": "SG",
 "groupe": "G",
 "nom": "Franziska Ryser",
-"vu": 39015
+"vu": 39176
 },
 "4287": {
 "canton": "ZH",
 "groupe": "GL",
 "nom": "Barbara Schaffner",
-"vu": 39015
+"vu": 39176
 },
 "4288": {
 "canton": "ZH",
 "groupe": "G",
 "nom": "Marionna Schlatter",
-"vu": 39015
+"vu": 39176
 },
 "4289": {
 "canton": "ZH",
 "groupe": "G",
 "nom": "Meret Schneider",
-"vu": 39015
+"vu": 39176
 },
 "4290": {
 "canton": "ZH",
 "groupe": "RL",
 "nom": "Andri Silberschmidt",
-"vu": 39015
+"vu": 39176
 },
 "4292": {
 "canton": "UR",
 "groupe": "M-E",
 "nom": "Simon Stadler",
-"vu": 39015
+"vu": 39176
 },
 "4293": {
 "canton": "TG",
 "groupe": "V",
 "nom": "Manuel Strupler",
-"vu": 39015
+"vu": 39176
 },
 "4295": {
 "canton": "AG",
 "groupe": "S",
 "nom": "Gabriela Suter",
-"vu": 39015
+"vu": 39176
 },
 "4296": {
 "canton": "SG",
 "groupe": "RL",
 "nom": "Susanne Vincenz-Stauffacher",
-"vu": 39015
+"vu": 39176
 },
 "4297": {
 "canton": "GE",
@@ -37014,7 +37063,7 @@
 "canton": "ZG",
 "groupe": "G",
 "nom": "Manuela Weichelt",
-"vu": 39015
+"vu": 39176
 },
 "4299": {
 "canton": "SO",
@@ -37032,13 +37081,13 @@
 "canton": "LU",
 "groupe": "M-E",
 "nom": "Priska Wismer-Felder",
-"vu": 39015
+"vu": 39176
 },
 "4310": {
 "canton": "BE",
 "groupe": "V",
 "nom": "Lars Guggisberg",
-"vu": 39015
+"vu": 39176
 },
 "4311": {
 "canton": "TI",
@@ -37050,103 +37099,103 @@
 "canton": "TI",
 "groupe": "S",
 "nom": "Bruno Storni",
-"vu": 39015
+"vu": 39176
 },
 "4313": {
 "canton": "AG",
 "groupe": "RL",
 "nom": "Maja Riniker",
-"vu": 39015
+"vu": 39174
 },
 "4314": {
 "canton": "AG",
 "groupe": "V",
 "nom": "Stefanie Heimgartner",
-"vu": 39015
+"vu": 39176
 },
 "4315": {
 "canton": "BL",
 "groupe": "G",
 "nom": "Florence Brenzikofer",
-"vu": 39015
+"vu": 39176
 },
 "4317": {
 "canton": "AG",
 "groupe": "V",
 "nom": "Alois Huber",
-"vu": 39015
+"vu": 39176
 },
 "4318": {
 "canton": "BS",
 "groupe": "S",
 "nom": "Sarah Wyss",
-"vu": 39015
+"vu": 39176
 },
 "4319": {
 "canton": "VS",
 "groupe": "V",
 "nom": "Michael Graber",
-"vu": 39015
+"vu": 39176
 },
 "4320": {
 "canton": "VS",
 "groupe": "S",
 "nom": "Emmanuel Amoos",
-"vu": 39015
+"vu": 39176
 },
 "4323": {
 "canton": "VD",
 "groupe": "GL",
 "nom": "Céline Weber",
-"vu": 39015
+"vu": 39176
 },
 "4324": {
 "canton": "BS",
 "groupe": "RL",
 "nom": "Patricia von Falkenstein",
-"vu": 39015
+"vu": 39176
 },
 "4326": {
 "canton": "ZH",
 "groupe": "V",
 "nom": "Benjamin Fischer",
-"vu": 39015
+"vu": 39176
 },
 "4327": {
 "canton": "VD",
 "groupe": "G",
 "nom": "Raphaël Mahaim",
-"vu": 39015
+"vu": 39176
 },
 "4329": {
 "canton": "VD",
 "groupe": "RL",
 "nom": "Daniel Ruch",
-"vu": 39015
+"vu": 39176
 },
 "4331": {
 "canton": "BE",
 "groupe": "M-E",
 "nom": "Marc Jost",
-"vu": 39015
+"vu": 39176
 },
 "4333": {
 "canton": "AG",
 "groupe": "M-E",
 "nom": "Andreas Meier",
-"vu": 39015
+"vu": 39176
 },
 "4334": {
 "canton": "GE",
 "groupe": "V",
 "nom": "Thomas Bläsi",
-"vu": 39015
+"vu": 39176
 },
 "4335": {
 "canton": "SG",
 "groupe": "V",
 "nom": "Michael Götte",
-"vu": 39015
+"vu": 39176
 }
 },
 "ordre": [
@@ -37369,7 +37418,8 @@
 "17101",
 "17404",
 "18110",
-"18118"
+"18118",
+"18120"
 ],
 "scrutins": {
 "31148": {
@@ -79391,6 +79441,1506 @@
 "sujet": "Vote sur l'ensemble",
 "titre": "Loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)",
 "v": "o no   oooooo o-oeoooo   oo-ooooooooooo   -ooooo-ooooonon-o-o-pooooooo ooooooooooooooo  oeoooooeoo ooooooo-oo oo-oooeoooo o oo- ooooooooooo-ooooooooooooooonoooao-onnoooooooooooo-oo-ooooo-oooooooo-ooo oooooooo-ooooooooooo"
+},
+"39017": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit XVII Molina",
+"objet": "26.051",
+"oui": "Antrag der Mehrheit",
+"sujet": "Finanzhaushaltgesetz, Art. 17e Abs. 1bis",
+"titre": "Loi fédérale sur le fonds pour l’armement (LFArm)",
+"v": "o oo   onnooo ooneoooo   nooooonoonnoon   ooooon-oooono-oononooonooooo nnnonnonononooo  opnonnooon nnonnnnonn oononoeoono n ooo nnooononaoononoooonoooonnooooooooooooononooonoooo-oonoooononnononononno nnonnnnonnonnnnnnnoo"
+},
+"39018": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit XVIII De Ventura",
+"objet": "26.051",
+"oui": "Antrag der Mehrheit",
+"sujet": "Art. 1 Abs. 1",
+"titre": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"v": "o oo   onnooo ooneoooo   nooooonoonnoon   ooooon-oooono-oononooonooooo nnoonnonononooo  opnonnooon nnonnnnonn oononoeoono n ooo nnooononaoonoooooonoooonnooooooooooooononooonoooo-oonoooononnononononno nnonnnnonnonnnnnnnoo"
+},
+"39019": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit XIX Gaillard",
+"objet": "26.051",
+"oui": "Antrag der Mehrheit",
+"sujet": "Art. 2",
+"titre": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"v": "o oo   oonooo ooneoooo   oooooonoonnoon   ooooon-oooono-oononooonooooo onoonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooononooonoooooonoooonnooooooooooooononooonoooo-oonoooononnononooonno nnononnonnonnnnnonoo"
+},
+"39020": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit II Jauslin",
+"objet": "26.051",
+"oui": "Antrag des Bundesrates ",
+"sujet": "Abstimmung über die Konzepte (gilt auch für die Entwürfe 2 bis 4)",
+"titre": "Arrêté fédéral sur le financement de dépenses d’armement de l’armée au moyen d’un relèvement de la taxe sur la valeur ajoutée",
+"v": "n oo   nnnono oonennon   nnnnnonnnnnnon   onnoan-ooonno-oononnonnoooan nnnonnnnnnnnono  opnnnnnnnn nnonnnnnnn nnnonoennnn n non nnoonnonnnonnnnoannnononnoooonoonnaooononnnnnnnoo-nonnoonnonnonnnnnanno nnonnnnonnonnnnnnnon"
+},
+"39021": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit III Gaillard",
+"objet": "26.051",
+"oui": "Antrag der Minderheit II Jauslin",
+"sujet": "Abstimmung über die Konzepte (gilt auch für die Entwürfe 2 bis 4)",
+"titre": "Arrêté fédéral sur le financement de dépenses d’armement de l’armée au moyen d’un relèvement de la taxe sur la valeur ajoutée",
+"v": "a na   oonaoa aaaeooaa   oooooaaoaaaaaa   oanaaa-oaanaa-anaaanaaaaaaaa oaoanaonoaoaaoa  apaaaoonoa anaanaaana oaaanaeoaao o aao aaaaaaanoaaaaooaooaoanaaaaaaaaaaaoaaaaaaaaooanoaa-aaaaaaoaaaaaaoaooaaaa aaanonaannaaaaaaonaa"
+},
+"39022": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit II Jauslin\r\n",
+"objet": "26.051",
+"oui": "Antrag der Mehrheit",
+"sujet": "Abstimmung über die Konzepte (gilt auch für die Entwürfe 2 bis 4)",
+"titre": "Arrêté fédéral sur le financement de dépenses d’armement de l’armée au moyen d’un relèvement de la taxe sur la valeur ajoutée",
+"v": "o oo   nnnono oonenooo   nnnnnonnonnoon   ooooan-oooono-oononooonooooo nnnonnnnnnnnono  opnonnnonn nnonnnnonn nononoenonn n oon nnooononnoononnoonnnooonnoooooooonoooononoonnonoo-oonoooononnonnnnnanno nnonnnnonnonnnnnnnoo"
+},
+"39023": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Ablehnung des Antrages der Minderheit IX De Ventura",
+"objet": "26.051",
+"oui": "Zustimmung zum Antrag der Minderheit IX De Ventura",
+"sujet": "Ersatz von Ausdrücken",
+"titre": "Loi fédérale sur le fonds pour l’armement (LFArm)",
+"v": "n nn   nnonnn nnoennnn   nnnnnnonnoonno   nnnnno-nnnnon-nnononnnonnnnn nonnoononononnn  npononnnno oonoooonoo nnononennon n nnn oonnnononnnonannnnonnnnoonnnnnnnnnnnnnononnnonnnn-nnonnnnonoonononnnoon oononoonoonooooononn"
+},
+"39024": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Ablehnung des Antrages der Minderheit X Zryd",
+"objet": "26.051",
+"oui": "Zustimmung zum Antrag der Minderheit X Zryd",
+"sujet": "Art. 2a",
+"titre": "Loi fédérale sur le fonds pour l’armement (LFArm)",
+"v": "n nn   noonnn nnoennnn   onnnnnonnoonno   nnnnno-nnnnon-nnononnnonnnnn oonnoononononnn  nponoonnno oonoooonoo nnononennon o nnn oonnnonoonnonnnnnnonnnnoonnnnnnnnnnnnnononnnonnnn-nnonnnnonoononononoon oonoooonoonooooooonn"
+},
+"39025": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Ablehnung des Antrages der Minderheit XI Seiler Graf",
+"objet": "26.051",
+"oui": "Zustimmung zum Antrag der Minderheit XI Seiler Graf",
+"sujet": "Art. 2a",
+"titre": "Loi fédérale sur le fonds pour l’armement (LFArm)",
+"v": "n nn   nnonnn nnoennnn   nnnnnnonnoonno   nnnnno-nnnnon-nnononnnonnnnn nonn-ononononnn  npononnnno oonoooonoo nnononennon n nnn oonnnononnnonnnnnnonnnnoonnnnnnnnnnnnnononnnonnnn-nnonnnnonoonononnnoon oononoonoonooooononn"
+},
+"39026": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Ablehnung des Antrages Funiciello",
+"objet": "26.051",
+"oui": "Zustimmung zum Antrag Funiciello",
+"sujet": "Art. 2a",
+"titre": "Loi fédérale sur le fonds pour l’armement (LFArm)",
+"v": "n nn   nnonnn nnoennnn   nnnnnnonnoonno   nnnnno-nnnnon-nnononnnonnnnn nonnoononononnn  npononnnno oonoooonoo nnononennon n nnn oonnnononnnonnnnnnonnnnoonnnnnnnnnnnnnononnnonnnn-nnonnnnonoonononnnoon oononoonoonooooononn"
+},
+"39027": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Ablehnung des Antrages der Minderheit XII De Ventura",
+"objet": "26.051",
+"oui": "Zustimmung zum Antrag der Minderheit XII De Ventura",
+"sujet": "Art. 3a",
+"titre": "Loi fédérale sur le fonds pour l’armement (LFArm)",
+"v": "n nn   noonnn nnoennnn   onnnnnonnoonno   nnnnno-nnnnonnnnononnnonnnnn ooonoononononnn  nponoonnno oonoooonoo nnononennon o nnn oonnnonoannononnnnonnnnoonnnnnnnnnnnnnononnnonnnn-nnonnnnonoononononoon oonoooonoonooooooonn"
+},
+"39028": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Ablehnung des Antrages der Minderheit XIII Molina",
+"objet": "26.051",
+"oui": "Zustimmung zum Antrag der  Minderheit XIII Molina",
+"sujet": "Art. 4 Abs. 3",
+"titre": "Loi fédérale sur le fonds pour l’armement (LFArm)",
+"v": "n nn   nnonnn nnoennnn   nnnnnnonnoonno   nnnnno-nnnnonnnnononnnonnnnn noonoononononnn  npononnnno oonoooonoo nnononennon n nnn oonnnononnnononnnnonnnnoonnnnnnnnnnnnnononnnonnnn-nnonnnnonoonononnnoon oononoonoonooooononn"
+},
+"39029": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit XV Gaillard",
+"objet": "26.051",
+"oui": "Antrag der Minderheit XIV Gaillard",
+"sujet": "Art. 6 Abs. 2",
+"titre": "Loi fédérale sur le fonds pour l’armement (LFArm)",
+"v": "o oo   aoaoao oonennoo   oannnonnonnoon   oooona-oooonoooononooonoooao onooannaannnono  opnononoon aaoaaaaoan ooaoaoenoan o ooo naooononoooaooaooannooonnoooooooonoooononoonnonoo-oonooonnonnonnnnoonno anononaoaaonnannoaoo"
+},
+"39030": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Ablehnung des Antrages der Minderheit XIV Gaillard\r\n",
+"objet": "26.051",
+"oui": "Zustimmung zum Antrag der Minderheit XIV Gaillard\r\n",
+"sujet": "Art. 6 Abs. 2",
+"titre": "Loi fédérale sur le fonds pour l’armement (LFArm)",
+"v": "n nn   noannn nnoennnn   onnnnnonnoonno   nnnnoa-nnnnonnnnononnnonnnnn oonnoonanononnn  nponoonnno aanaaaanao nnananennan o nnn oannnonoannannnnnnonnnnoonnnnnnnnnnnnnononnnonnnn-nnonnnnonoononononoon aonoooanaanooaoooann"
+},
+"39031": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Ablehnung des Antrages der Minderheit XVI Gaillard",
+"objet": "26.051",
+"oui": "Zustimmung zum Antrag der Minderheit XVI Gaillard",
+"sujet": "Art. 6 Abs. 3",
+"titre": "Loi fédérale sur le fonds pour l’armement (LFArm)",
+"v": "n nn   nnannn nnoennnn   nnnnnnonnoonno   nnnnoa-nnnnonnnnononnnonnnnn noonaonanononnn  npononnnno aanaaaanao nnananennan n nnn oannnononnnanonnnnonnnnoonnnnnnnnnnnnnononnnonnnn-nnonnnnonoonononnnoon aononoanaanooaoonann"
+},
+"39032": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit II Jauslin, III Gaillard und des Bundesrates (Eintreten)",
+"objet": "26.051",
+"oui": "Antrag der Mehrheit, und der Minderheit I De Ventura (Nichteintreten)",
+"sujet": "Entrée en matière",
+"titre": "Arrêté fédéral sur le financement de dépenses d’armement de l’armée au moyen d’un relèvement de la taxe sur la valeur ajoutée",
+"v": "o oo   nnnono oonenooo   nnnnnonnonnoon   ooooon-oooonoooononooonooooo nnnonnnnnnnnono  opnonnnonn nnonnnnonn nononoenonn n oon nnooononnoononnoonnnooonnoooooooonoooononoonnonoo-oonoooononnonnnnnonno nnonnnnonnonnnnnnnoo"
+},
+"39033": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit II Jauslin und des Bundesrates (Eintreten)",
+"objet": "26.051",
+"oui": "Antrag der Mehrheit und der Minderheit I De Ventura und III Gaillard (Nichteintreten)",
+"sujet": "Entrée en matière",
+"titre": "Loi fédérale régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA)",
+"v": "o oo   nnnono oonenooo   nnnnnonnonnoon   ooooon-oooonoooononooonooooo nnnonnnnnnnnono  opnonnnonn nnonnnnonn nononoenonn n oon nnooononnoononnoonnnooonnoooooooonoooononoonnonoo-oonoooononnonnnnnanno nnonnnnonnonnnnnnnoo"
+},
+"39034": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit I De Ventura (Nichteintreten)",
+"objet": "26.051",
+"oui": "Antrag der Mehrheit und der Minderheit II Jauslin, III Gaillard und des Bundesrates  (Eintreten)",
+"sujet": "Entrée en matière",
+"titre": "Loi fédérale sur le fonds pour l’armement (LFArm)",
+"v": "o oo   oonooo ooneoooo   oooooonoonnoon   ooooon-oooonoooononooonooooo onoonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooononooonoooooonoooonnooooooooooooononooonoooo-oonoooononnononooanno nnononnonnonnnnnonoo"
+},
+"39035": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit I De Ventura, II Jauslin und III Gaillard (Nichteintreten)",
+"objet": "26.051",
+"oui": "Antrag der Mehrheit (Eintreten)",
+"sujet": "Entrée en matière",
+"titre": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"v": "o oo   nnnoao oonenooo   nnnnnonnonnoon   ooooon-oooonoooononooonooooo nnnonnnnnnnnono  opnonnnonn nnonnnnonn nononoenonn n oon nnooononnoononnoonnnooonnoooooooonoooononoonnonoo-oonoooononnonnnnnonno nnonnnnonnonnnnnnnoo"
+},
+"39036": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit IV Andrey (Rückweisung)",
+"objet": "26.051",
+"oui": "Antrag der Mehrheit (keine Rückweisung)",
+"sujet": "Rückweisungsantrag (gilt auch für die Entwürfe 2 - 4)",
+"titre": "Arrêté fédéral sur le financement de dépenses d’armement de l’armée au moyen d’un relèvement de la taxe sur la valeur ajoutée",
+"v": "o oo   oonooo ooneoooo   oooooonoonnoon   ooooon-oooonoooononooonooooo onoonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooon-nooonoooooonoooonnooooooooooooononooonoooo-oonoooononnononooonno nnononnonnonnnnnonoo"
+},
+"39037": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit V Andrey (Rückweisung)",
+"objet": "26.051",
+"oui": "Antrag der Mehrheit (keine Rückweisung)",
+"sujet": "Rückweisungsantrag (gilt auch für die Entwürfe 2 - 4)",
+"titre": "Arrêté fédéral sur le financement de dépenses d’armement de l’armée au moyen d’un relèvement de la taxe sur la valeur ajoutée",
+"v": "o oo   oonooo ooneoooo   oooooonoonnoon   ooooon-oooonoooononooonooooo onoonnonononooo  opnonoooon nno-nnnonn oononoeoono o ooo nnooononooonoaoooonoooonnooooooooooooononooonoooo-oonoooononnononooonno nnononnonnonnnnnonoo"
+},
+"39038": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit VI Gaillard (Rückweisung)",
+"objet": "26.051",
+"oui": "Antrag der Mehrheit (keine Rückweisung)",
+"sujet": "Rückweisungsantrag (gilt auch für die Entwürfe 2 - 4)",
+"titre": "Arrêté fédéral sur le financement de dépenses d’armement de l’armée au moyen d’un relèvement de la taxe sur la valeur ajoutée",
+"v": "o oo   oonooo ooneoooo   oooooonoonnoon   ooooon-oooonoooononooonooooo onnonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooononooononoooonoooonnooooooooooooononooonoooo-oonoooononnononooonno nnononnonnonnnnnonoo"
+},
+"39039": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit VII Molina (Rückweisung)",
+"objet": "26.051",
+"oui": "Antrag der Mehrheit (keine Rückweisung)",
+"sujet": "Rückweisungsantrag (gilt auch für die Entwürfe 2 - 4)",
+"titre": "Arrêté fédéral sur le financement de dépenses d’armement de l’armée au moyen d’un relèvement de la taxe sur la valeur ajoutée",
+"v": "o oo   oonooo ooneoooo   oooooonoonnoon   ooooon-oooonoooononooonooooo onoonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooononooonoooooonoooonnooooooooooooononooonoooo-oonoooononnononooonno nnononnonnonnnnnonoo"
+},
+"39040": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Antrag der Minderheit VIII Zryd (Rückweisung) ",
+"objet": "26.051",
+"oui": "Antrag der Mehrheit (keine Rückweisung)",
+"sujet": "Rückweisungsantrag (gilt auch für die Entwürfe 2 - 4)",
+"titre": "Arrêté fédéral sur le financement de dépenses d’armement de l’armée au moyen d’un relèvement de la taxe sur la valeur ajoutée",
+"v": "o oo   oonooo ooneoooo   oooooonoonnoon   ooooon-oooonoooononooonooooo onoonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooononooonoaoooonoooonnooooooooooooononooonoooo-oonoooononnononooonno nnononnonnonnnnnonoo"
+},
+"39041": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Ablehnung der Vorlage",
+"objet": "26.051",
+"oui": "Annahme der Vorlage",
+"sujet": "Vote sur l'ensemble",
+"titre": "Loi fédérale sur le fonds pour l’armement (LFArm)",
+"v": "o oo   oonooo ooneoooo   oooooonoonnoon   ooooon-oooonoooononooonooooo onoonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooononooonoooooonoooonnooooooooooooononooonoooo-oonoooononnononooonno nnononnonnonnnnnonoo"
+},
+"39043": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Ablehnung der Vorlage",
+"objet": "26.051",
+"oui": "Annahme der Vorlage",
+"sujet": "Vote sur l'ensemble",
+"titre": "Arrêté fédéral sur le financement de dépenses d’armement de l’armée au moyen d’un relèvement de la taxe sur la valeur ajoutée",
+"v": "o nn   ooanon nnoeoono   ooooonooooonno   noonaa-nnnoonnnnonoonoonnnno ooonaooaoooonon  npoooooooo oonoaaoooo ooononeoooo o ono aonnoanoooaaooonnooononoonnnnonnoonnnnonooooooonn-onoonnoonoonoooooaoon oonoooanoonooooooono"
+},
+"39044": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "Ablehnung der Vorlage",
+"objet": "26.051",
+"oui": "Annahme der Vorlage",
+"sujet": "Vote sur l'ensemble",
+"titre": "Loi fédérale régissant la taxe sur la valeur ajoutée (Loi sur la TVA, LTVA)",
+"v": "n nn   ooanon nnoeoonn   ooooonoonoonno   nnnnno-nnnnonnnnononnnonnnnn ooonoooooooonon  nponooonoo oonoaoonao onononeonoo o nno oonnnonoonnonoonnooonnnoonnnnnnnnonnnnononooononn-nnonnnoonoonooooonoon oonoooonoonooooooonn"
+},
+"39045": {
+"affaire": "Financement de dépenses d’armement de l’armée au moyen d’un relèvement de la TVA",
+"date": "2026-12-01",
+"non": "",
+"objet": "26.051",
+"oui": "",
+"sujet": "",
+"titre": "Arrêté fédéral sur le financement de dépenses d’armement de l’armée au moyen d’un relèvement de la taxe sur la valeur ajoutée",
+"v": "n nn   ooanon nnoeoonn   ooooonoonoonno   nnnnna-nnnnonnnnononnnonnnnn ooonoooooooonon  nponooonoo oononaonao onononeonoo o nno oonnnonoonnonoonnooonnnoonnnnnnnnonnnnononooononn-nnonnnoonoonooooonoon oonoooonoonooooooonn"
+},
+"39046": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Götte",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss Verwaltungsdelegation)",
+"sujet": "Behörden und Gerichte \r\nBundesversammlung /Besuchs- und Informationszentrum des Parlaments",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n nn   aoonon nnoeoonn   ooooonoanoonno   nnonnoennnnonnnno-oonoonnnno ooonooooaoaonan  npoooonnoo oonooooooo ooononeonoo o nno oonnoonooanoooonnooon-noonnnnonnoonnnnonooooooonnennoonnoonoonooooanoon oonoooonoonooooo-ono"
+},
+"39047": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Götte",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Bundeskanzlei \r\nSammelkredit für Digitalisierungsvorhaben der Departemente",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o nn   ooonon nnoeoono   ooooonoooooono   nnonnoennnoonnnno-onnoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooon-noonnnnonnoonnnnonooooooonneonoonnoonoonooooonoon oonoooonoonooooo-ono"
+},
+"39048": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Bürgi Roman",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "EJPD - Generalsekretariat EJPD\r\nDepartementaler Ressourcenpool",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o nn   ooonon nnoeoono   ooooonoooooono   noonooennnoonnnno-oonoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooon-noonnnnonnoonnnnonooooooonneonoonnoonoonoooooaoon oonoooonoonooooo-ono"
+},
+"39049": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Schilliger (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Bundesamt für Justiz \r\nFunktionsertrag (Globalbudget)",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n nn   ooonon nnoeoonn   ooooonoonoonno   nnnnnoennnno-nnno-onnnonnnnn ooonoooooooonon  nponooonoo oonoooonoo onononeonoo o nno oonnnonoonnonoonnooon-noonnnnnnnnonnnnononooononnennonnnoonoonooooonoon oonoooonoonooooo-onn"
+},
+"39050": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit I Bürgi Roman",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Bundesamt für Justiz\r\nFunktionsaufwand (Globalbudget)",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n nn   ooonon nnoeoono   ooooonoonooono   nnonnoennnno-nnno-onnoonnnno ooonoooooooonon  npooooonoo oonooooooo ooononeonoo o ono oonnoonooonoooonnooon-noonnnnonnoonnnnonooooooonnennonnnoonoonooooonoon oonoooonoonooooo-ono"
+},
+"39051": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Wermuth",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "VBS - Generalsekretariat VBS\r\nDepartementaler Ressourcenpool",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oo   oonooo ooneoooo   oooooonoonnoon   oooooneoooon-ooon-nooonooooo onoonnonononooo  opnonoooon nnonnnnonn oononoeoono o oao nnooononooonoooooonoo-onnooooooooooooononooonooooeoonoooononnononooonno nnononnonnonnnnn-noo"
+},
+"39052": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Stettler Thomas",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "EFD - Generalsekretariat EFD\r\nDepartementaler Ressourcenpool",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o nn   ooonon nnoeoono   ooooonoooooono   noonaoennnoonnnno-oonoonnnno ooonoooooooonnn  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooon-noonnnnonnoonnnnonooooooonneonoonnoonoonooooonoon oonoooonoonooooo-ono"
+},
+"39053": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Andrey",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Eidg. Finanzverwaltung / Gewinnausschüttung und ausserordentliche Gewinnausschüttung SNB",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oo   oonooo ooneoooo   oooooonoonnoon   oooooneoooonoooon-nooonooooo onoonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooononooon-ooooonoo-onnooooooooooooononooonooooeoonoooononnononooanno nnononnonnonnnnn-noo"
+},
+"39054": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Farinelli (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Eidg. Finanzverwaltung \r\nGeld und Kapitalmarktanlagen",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n nn   ooonon nnoeoonn   ooooonoonoonno   nnnnnoennnnonnnno-onnnonnnnn ooonoooooooonon  nponooonoo oonoooonoo onononeonoo o nno oonnnonoonnonoonnooon-noonnnnnnnnonnnnononooononnennonnnoonoonooooonoon oonoooonoonooooo-onn"
+},
+"39055": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Farinelli (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Eidg. Finanzverwaltung / Liquidationserlöse nachrichtenlose Vermögen",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n nn   ooonon nnoeoonn   ooooonoonoonno   nnnnnoennnnonnnno-onnnonnnnn ooonoooooooonon  nponooonoo oonoooonoo onononeonoo o nno oonnnonoonnonoonnooon-noonnnnnnnnonnnnononooononnennonnnoonoonooooonoon oonoooonoonooooo-onn"
+},
+"39056": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Götte",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Eidg. Finanzverwaltung \r\nRessourcenausgleich",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o nn   noonon nnoeoono   ooooonoooooono   nnonnoennnoonnnno-oonoonnnno ooonoooooooonon  npoooonooo oonooooooo ooononeoooo o ono oonnoonooono-oonnooon-noonnnnoanoonnnnonooooooonneonoonnoonoonoooooaoon oonoooonoonooooo-ono"
+},
+"39057": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Andrey",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Staatssekretariat für internationale Finanzfragen\r\nAbgeltung PLB für systemrelevante Banken",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oo   oonooo ooneoooo   oooooonoonnoon   oooooneoooonoooon-nooonooooo onoonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooononooonoooooonoo-onnooooooooooooononooonooooeoonoooononnononooonno nnononnonnonnnnn-noo"
+},
+"39058": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Fafrinelli (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Eidg. Steuerverwaltung\r\nVerzugszinsen Steuern und Abgaben",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n nn   ooonon nnoeoonn   ooooonoonoonno   nnnnooennnnonnnno-onnnonnnnn ooonoooooooonon  nponooonoo oonoooonoo onononeonoo o nno oonnnonoonnonoonnooon-noonnnnnnnnonnnnononooononnennonnnoonoonoooooaoon oonoooonoonooooo-onn"
+},
+"39059": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Farinelli (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Bundesamt für Zoll und Grenzsicherheit\r\nSammelposition Ertrag/Einnahmen BAZG",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n nn   ooonon nnoeoonn   ooooonoonoonno   onnnooennnnonnnno-onnnonnnnn ooonoooooooonon  nponooonoo oonoooonoo onononeonoo o nno oonnnonoonnonoonnooon-noonnnnnnnnonnnnononooononnennonnnoonoonoooooooon oonoooonoonooooo-onn"
+},
+"39060": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Stettler Thomas",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Eidg. Personalamt\r\nLohnmassnahmen",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n nn   ooonon nnoeoonn   ooooonoonoonno   onnnooennnnonnnno-onnnonnnnn ooonoooooooonon  nponooanoo oonoooonoo onononeonoo o nno oonnnonoonnonoonnooon-noonnnnnnnnonnnnononooononnennonnnoonoonoooooooon oonoooonoonooooo-onn"
+},
+"39061": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Gafner ",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "WBF -  Generalsekretariat WBF\r\nDepartementaler Ressourcenpool",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o nn   ooonon nnoeoono   ooooonoooooono   noonnoennnoonnnno-oonoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooon-noonnnnonnoonnnnonooooooonneonoonnoonoonoooooooon oonoooonoonooooo-ono"
+},
+"39062": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Guggisberg",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Büro für Konsumentenfragen",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n nn   aoonon nnoeoano   oooaonoonoonno   noannoennnnonnnno-onnoonnnno ooonoooooooonon  npooooonoo oonooooooo ooononeonoo o ono oonnoonooononoonnooon-noonnnnannoonnnnonooooooonnennoonnoonoonoooooaoon oonoooonoonooooo-ono"
+},
+"39063": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Gafner",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Wettbewerbskommission\r\nFunktionsaufwand (Globalbudget)",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n nn   noonon nnoeoono   ooooonoonoonno   nnonnoennnoonnnno-oonoonnnno ooonoooooooonon  npoooonooo oonooooooo ooononeonoo o ono oonnoonooonoooonnooon-noonnnnonnoonnnnonooooooonnennoonnoonoonooooonoon oonoooonoonooooo-ono"
+},
+"39064": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit I Stettler Thomas",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Kontengruppen - Personalausgaben",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n nn   ooonon nnoeoono   ooooonoonoonno   nnnnooennnnonnnno-onnoonnnno ooonoooooooonon  npooooonoo oonooooooo ooononeonoo o ono oonnoonooononoonnooon-noonnnnnnnoonnnnonooooooonnennonnnoonoonoooooooon oonoooonoonooooo-ono"
+},
+"39065": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Götte",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Kontengruppen - Beratung und externe Dienstleistungen",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n nn   noon-n nnoennna   ooonononnoonno   nnnnnoennnnonnnno-onnnonnnno ooonoooonononnn  npoooonnoo oonooooooo oaononeonon o nnn oonnoonoonnonoonnooon-noonnnnnnnoonnnnonooooooonnennonnnoonoonooooonoon oonoooonoonooooo-ono"
+},
+"39067": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Wermuth",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Eidg. Steuerverwaltung\r\nLeistungsgruppe 1: Direkte Bundessteuer, Verrechnungsteuer und Stempelabgaben sowie Amtshilfe",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oo   onnooo ooneoooo   nooooonoonnoon   oooooneoooonoooon-nooonooooo nnoonnonononooo  opnonnooon nnonnnnonn oononoeoono n ooo nnooononnoonoooooonoo-onnooooooooooooononooonooooeoonoooononnononononno nnonnnnonnonnnnn-noo"
+},
+"39068": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit II Stettler Thomas",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Kontengruppen - Personalausgaben",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n nn   ooonon nnoeoono   ooooonoanooono   onnnooennnnonnnno-onnoonnnno ooonoooooooonon  npoooonnoo oonooooooo ooononeonoo o ono oonnoonooononoonnooon-noonnnnnnnoonnnnonooooooonnennoonnoonoonoooooooon oonoooonoonooooo-ono"
+},
+"39069": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit III Götte",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Kontengruppen - Personalausgaben",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n nn   ooonon nnoeoono   ooooonoanooono   onnnooennnnonnnno-onnoonnnno ooonoooooooonon  npoooonnoo oonooooooo ooononeonoo o ono oonnoonooononoonnooon-noonnnnnnnoonnnnonooooooonnennonnnoonoonoooooooon oonoooonoonooooo-ono"
+},
+"39071": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Nause (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit ",
+"sujet": "WBF / Staatssekretariat für Wirtschaft \r\nSchweizer Tourismus ",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "a oo   noooao oooennon   onnnnoonnoonoo   onooooeoooaoooooo-ooooooooon oonooonononoono  oponoonono oonoooonoo nnoo-oenoon o non oooonoooonoonnnoanonoaoooonoonoonnooooooonnnonnooeoooaoonoooooononoaooo ooooooooooooooooooon"
+},
+"39072": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Kaufmann  (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit ",
+"sujet": "SECO\r\nNeue Regionalpolitik ",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "a oo   noooao oooennon   onnnnoonnooooo   ooooooeoooooooooo-ooooooooon oonooonononoono  oponoonono ooooooanoo nnoaooenoon o -on oooonoooonoonnnoononoooooonoonoonnoooooaonnnonnooeooonoonoooooononooooo oooooooooooooooonoon"
+},
+"39073": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Guggisberg\r\n",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (kein Auftrag an BR)\r\n",
+"sujet": "SECO\r\nLeistungen des Bundes an die ALV ",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o nn   ooonon nnoeoono   ooooonoooooono   noonnoennnoonnnno-oonoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooononoonnnnonnoonnnnonooooooonneonoonnoonoonooooo-oon oonoooonoonooooooono"
+},
+"39074": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Kälin",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss Bundesrat)",
+"sujet": "Bundesamt für Landwirtschaft\r\nEntsorgungsbeiträge",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n oo   onnooo ooneoooo   nooooononnnnon   onnooneoooonoooon-noonnooooo nnnonnonononooo  opnonnonon nnonnnnonn oononoeon-o n ooo nnooononnoononoooonnooonnoooooonoooooononooonooooeoonoooononnononononno nnonnnnoononnnnnnnoo"
+},
+"39076": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "ntrag der Minderheit Gredig",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss Bundesrat)\r\n",
+"sujet": "Bundesamt für Landwirtschaft\r\nEntsorgungsbeiträge",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oo   onnooo ooneoooo   nooooononnnnon   onaooneoooonoooon-noonnooooo nnnonnonononooo  opnonnooon nnonnnnonn oononoeonao n ooo naooononaoononoooonoooonnooooooooooooononooonooooenonoooononnononononno nnonnnnoononnnnnnnoo"
+},
+"39078": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit II Funiciello (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit ",
+"sujet": "Bundesamt für Landwirtschaft\r\nQualitäts- und Absatzförderung ",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n oo   onnooo ooneoooo   nooooononnnoon   onnooneoooonoooon-noonnooooo nnnonnonononooo  opnonnonon nnonnnnonn oononoeonao n ooo nnooononooononoooonoooonnooooooooooooononooonooooeoonoooononnononanonno nnonnnnoononnnnnnnoo"
+},
+"39079": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit I Gredig",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit \r\n",
+"sujet": "Bundesamt für Landwirtschaft\r\nQualitäts- und Absatzförderung ",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n oo   onnooo ooneoooo   nooooononnnoon   onnooneoooonoooon-noonnooooo nnnonnonononooo  opnonnonon nnonnnnonn oononoeonoo n ooo naooononoooaonoooonoooonnooooooooooooononooonooooeoonoooononnononanonno nnonnnnoononnnnnnnoo"
+},
+"39080": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Ablehnung der Minderheit I Kälin",
+"objet": "26.041",
+"oui": "Annahme der Minderheit I Kälin (gemäss Bundesrat)",
+"sujet": "Bundesamt für Landwirtschaft\r\nZulagen Milchwirtschaft ",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o nn   noonon nnoennnn   onnnononnoonno   noonnoennnnonnnno-onnoonnnnn oonnoononononnn  nponoonnno oonoooonoo nnononennnn o nnn oonnnononnnonnnnnnonnnnoonnnnnnnnannnnononnnononnennonnnnonoononooonoon oonoooonnonooooooonn"
+},
+"39081": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Ablehnung der Minderheit II Dobler Loïc",
+"objet": "26.041",
+"oui": "Annahme der Minderheit II Dobler Loïc",
+"sujet": "Bundesamt für Landwirtschaft\r\nZulagen Milchwirtschaft ",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o nn   noonan nnoennnn   onnnnnonooonno   noonnoennnoon-nno-oonoonnnnn oo-noononononnn  nponoonono oonoooonoo nnononeno-n o nnn oonnnono-nnonnnnnnonnonoonnnnnnnnnnnnnononnnononnennonnnnonoononoaonoon oonoooonnonooooooonn"
+},
+"39082": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Wyss (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit ",
+"sujet": "Bundesamt für Landwirtschaft\r\nBeihilfen Viehwirtschaft ",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n oo   onnoao ooneoooo   naoooonoonnoon   onnooneoooonoooon-noonnooooo nnnonnonononooo  opnonnooon nnonnnnonn oononoeooao n ooo nnooononaoononoooonooaonnooooooooooooononooonooooeoonoooononnononononno nnonnnnoononnnnnnnoo"
+},
+"39083": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit I Kälin (gemäss Bundesrat)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit ",
+"sujet": "Bundesamt für Landwirtschaft\r\nDirektzahlungen Landwirtschaft und Landwirtschaftliche Strukturverbesserungen ",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n oo   onnoao ooneoooo   naoooonoonnoon   onnooneoooonoooon-nnonnooooo nnnonnonononooo  opnonnooon ooonnnaonn oononoeoooo n ooo nnooononooooonoooonoooonnooooooooooooononooonooooeoonoooononnononan-nno ononnnnoononnnnnnnoo"
+},
+"39084": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit I Gredig (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit ",
+"sujet": "Bundesamt für Landwirtschaft\r\nDirektzahlungen Landwirtschaft und Landwirtschaftliche Strukturverbesserungen ",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n oo   onnoao ooneoooo   naoooonoonnoon   onnooneoooonoooon-nnonnooooo nnnonnonononooo  opnonnooon aoonnnnonn oononoeoooo n ooo naooononoooaonoooonnooonnooooooooooooononooononooeoonoooononnononnnonno ononnnnoononnnnnnnoo"
+},
+"39085": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Ablehnung der Minderheit II Wermuth",
+"objet": "26.041",
+"oui": "Annahme der Minderheit II Wermuth",
+"sujet": "Bundesamt für Landwirtschaft\r\nDirektzahlungen Landwirtschaft und Landwirtschaftliche Strukturverbesserungen ",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n nn   nnonnn nnoennnn   nnnnnnonnoonno   nnnnnoennnnonnnno-onnnonnnnn nonnoononononnn  npononnnno aonoooanoo nnononennnn n nnn oannnononnnannnnnnonnnnoonnnnnnnnnnnnnononnnonnnnennonnnnonoonononnnoon nononoonnonooooononn"
+},
+"39086": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Kaufmann",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR) ",
+"sujet": "Bundesamt für Landwirtschaft - Agroscope\r\nFunktionsaufwand (Globalbudget) ",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "a nn   nonnnn nnoen-no   oannnnonaooono   noonnnennnoonnnno-oonoonnnna ooonnonnnononnn  npoooonono nnnnnnnnno no-nnnenonn o onn -nnnoonononnnonnnnonnonoonnnnonnannnnnononnnooonneonoonnnonnononononoon nonooonnnnnoonoonnno"
+},
+"39087": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-02",
+"non": "Antrag der Minderheit Wermuth",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss Bundesrat)",
+"sujet": "Bundesamt für Wohnungswesen\r\nFörderung von gemeinnützigen Bauträgern ",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oo   oonooo ooneoooo   oooooonoonnoon   oooooneoooonoooon-nooonooooo onoonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooononooonoooooonoooonnooooooooaoooononooonooooeoonoooononnononooanno nnononnonnonnnnnonoo"
+},
+"39088": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Gafner",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "EDA/Europarat - Strassburg",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o ne   ooonon nn-eoono   ooooonoooooono   noonnoennnoonnnno-oonoonnnno ooonoooooooonon  npooooooo- oonooooooo ooononeoooo o ono oonnoon-oonoooonnooononoonnnnonnoonnnnonooooooonneonoonnoonoonoooooaoon oonoooonoonooooooono"
+},
+"39089": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Dobler Loïc",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "EDA / Nationale Menschenrechtsinstitution",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oe   onnoao oo-eoooo   nooooonoonnoon   oooooneoooonoooon-nooonoooon nnnonnonononooo  opnonnooon nnonnnnonn oononoeoono n ooo nnooono-noononoooonoooonnooooooooooooononooonooooeoonooonnonnonnnononno nnonn-nonnonnnnnnnoo"
+},
+"39090": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "",
+"objet": "26.041",
+"oui": "",
+"sujet": "EDA / Darlehen Immobilienstiftung FIPOI",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o ne   ooonon nn-eoono   ooooonoooooono   nnonnoennnoonnnno-oonoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooononoonnnnonooonnnnonooooooonneonoo-noonoonoooooooon oonoooonoonooooooono"
+},
+"39091": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Ablehnung des Antrages der Minderheit I Guggisberg",
+"objet": "26.041",
+"oui": "Zustimmung zum Antrag der Minderheit I Guggisberg",
+"sujet": "EDA / Entwicklungszusammenarbeit (bilateral)",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oe   nnnono oonennon   nnnanonnnnnnon   oonooneoooonoooon-nnonnoooon nnnonnnnnnnnono  opnnnnonnn nnonnnnnnn nnnonoennnn n non nnoonnonnnonnnnoonnnononnoooonoonnoooononnnnnnnooenonnoonnonnonnnnnoono nnonnnnonnonnnnnnnon"
+},
+"39092": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Ablehnung des Antrages der MinderheitII Andrey",
+"objet": "26.041",
+"oui": "Zustrimmung zum Antrag der Minderheit II Andrey",
+"sujet": "EDA / Entwicklungszusammenarbeit (bilateral)",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   nnonnn nnoennnn   nannnnonnoonno   nnnnnoennnnonnnno-onnnonnnna noonoononononnn  npononnnno oonoooonoo nnononennon n nna oonnnononnnononnnnonnnnoonnnnnnnnnnnnnononnnonnnnenno-nnnonoonooonnnoon oononoonoonooooononn"
+},
+"39093": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Ablehnung des Antrages der Minderheit III Funiciello",
+"objet": "26.041",
+"oui": "Zustimmung zum Antrag der Minderheit III Funiciello",
+"sujet": "EDA / Entwicklungszusammenarbeit (bilateral)",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   nnonnn nnoennnn   nnnnnnonnoonno   nnnnnoennnnonnnno-onnnonnnna noonoononononnn  npononnnno oonoooonoo nnononennon n nnn oonnnononnnononnnnonnnnoonnnnnnnnnnnnnononnnonnnnennonnnnonoonooonnnoon oononoonoonooooononn"
+},
+"39094": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Ablehnung desAntrages der Minderheit IV Wyss",
+"objet": "26.041",
+"oui": "Zustimmung zum Antrag der Minderheit IV Wyss",
+"sujet": "EDA / Entwicklungszusammenarbeit (bilateral)",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   anonnn nnoeonnn   nnnnnnonnoonno   nnnnnoennnnonnnno-onnnonnnna noonoonono-onnn  npononnnno oonoooonoo nnononennon n nno oonnnononnnononnnnonnnnoonnnnnnnnnnnnnononnnonnnnennonnnnonoonooonn-oon oononoonoonooooononn"
+},
+"39095": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Guggisberg",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "EDA / Unterstützung Ukraine und Region",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "a ne   ooonon nnoeoono   ooooonoooooono   noonnoennnoonnnno-oonoonnnno ooonoooooooonon  npooooaooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooononoonnnnonnoonnnnonooooooonneonoonnoonoonooooonoon oonoooonoonooooooono"
+},
+"39096": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Gafner",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "EDA / Darlehen und Beteiligungen Internationale Zusammenarbeit",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "a ne   ooonon nnoeoono   ooooonoooooono   noonnoennnoonnnno-onnoonnnno ooonoooooooonan  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooononoonnnnonnoonnnnonooooooonneonoonnoonoonooooonoon oonoooonoonooooooono"
+},
+"39097": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit I Gafner",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "EDA / Humanitäre Aktionen",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   noonon nnoeonno   ooonononnoonno   -oonnoennnnonnnno-onnoonnnno oo-noononononnn  npoooonnno oonooooooo aoononeonon o nno oonnoonooonoooonnnonnanoonnnnonnoannnnonoonoooannennoonnnonoonooooo-oon oonoooonoonooooooono"
+},
+"39098": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Bürgi Roman",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "EJPD, Generalsekretariat, Beiträge an internationale Organisationen",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   ooonon nnoeoono   ooooonoooooono   noonnoennnoonnnno-oonoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooononoonnnnonnoonnnnonooooooonneonoonnoonoonoooooaoon oonoooonoonooooooono"
+},
+"39099": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Funiciello",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Staatssekretariat für Migration\r\nFunktionsaufwand (Globalbudget)",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oe   oonoo- ooneoooo   oooooonoonnoon   oooooneoooonoooon-nooonooooo onnonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooononooononoooonoooonnooooooooooooononooonooooeoonoooononnononooanno nnononnonnonnnnnonoo"
+},
+"39100": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Ablehnung des Antrages der Minderheit II Wyss",
+"objet": "26.041",
+"oui": "Zustimmung zum Antrag der Minderheit II Wyss",
+"sujet": "Bundesasylzentren / Betriebsausgaben",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   noonnn nnoennnn   onnnnnonnoonno   nnnnnoennnnonnnno-onnnonnnnn ooonoononononnn  nponoonnno oonoooonoo nnononennon o nnn oonnnonoonnononnnnonnnnoonnnnnnnnnnnnnononnnonnnnennonnnnonoonooononoon oonoooonoonooooooonn"
+},
+"39101": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "AAblehnung des Antrages der Minderheit III Kälin",
+"objet": "26.041",
+"oui": "Zustimmung zum Antrag der Minderheit III Kälin",
+"sujet": "Bundesasylzentren / Betriebsausgaben",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   nnonnn nnoennnn   nnnnnnonnoonno   nnnnnoennnnonnnno-onnnonnnnn noonoononononnn  -pononnnno oonoooonoo nnononennon n nnn oonnnononnnononnnnonnnnoonnnnnnnnnnnnnononnnonnnnennonnnnonoonooonnnoon oononoonoonooooononn"
+},
+"39102": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Kälin (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Sozialhilfe Asylsuchende",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oe   onnooo ooneoooo   naoooonoonnoon   oooooneoooonoooon-nooonooooo nnnonnonononooo  opnonnooon nnonnnnonn oononoeoono n ooo nnooononnoononoooonoooonnooooooooooooononooonooooeoonoooononnonnnononno nnonnnnonnonnnnnnnoo"
+},
+"39103": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Sollberger",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (genmäss BR)",
+"sujet": "Beitrag an die Erweiterung der EU",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   ooonon nnoeoono   ooooonoaaooono   nnonnoennnnonnnno-oonoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooanonoonnnnonnoonnnnonooooooonneonoonnoonoonooooonoon oonoooonoonooooooono"
+},
+"39104": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Ablehnung des Antrages der Minderheit I Sollberger",
+"objet": "26.041",
+"oui": "Zustimmung zum Antrag Minderheit I Sollberger",
+"sujet": "Integrationsmassnahmen Ausländer",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oe   nnnono oonennon   nnnnnonnnnnoon   oonooneoooonoooon-nnonnoooon nnnonnnnnnnnono  opnnnnnnnn nnonnnnnnn nnnonoennnn n non nnoonnonnnonnnnoonnnononnoooonoonnoooononnnnnnnooenonnoonnonnonnnnnonno nnonnnnonnonnnnnnnon"
+},
+"39105": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Ablehnung des Antrages der Minderheit II Dobler Loïc",
+"objet": "26.041",
+"oui": "Zustimmung zum Antrag der Minderheit II Dobler Loïc",
+"sujet": "Integrationsmassnahmen Ausländer",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   nnonnn nnoennnn   nnnnnnonnoonno   nnnnnoennnnonnnno-onnnonnnnn noonoononononnn  npononnnno oonoooonoo nnononennon n nnn oonnnononnnononnnnonnnnoonnnnnnnnnnnnnononnnonnnnennonnnnonoonooonnnoon oononoonoonooooononn"
+},
+"39106": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Gafner",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Staatssekretariat für Wirtschaft / Schweizer Beitrag an ausgewählte EU-Mitgliedstaaten",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "a ne   ooonon nnoeoono   ooooonooaooono   noonnoennnoonnnno-oonoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooononoonnnnonnoonnnnonooooooonneonoonnoonoonooooono-n oonoooonoonooooooono"
+},
+"39107": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Pahud (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Bundesamt für Kommunikation / Beitrag Angebot SRG für das Ausland",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   noonon nnoeoonn   ooooonoanoonno   nnnnnoennnnonnnno-onnnonnnna ooonoooooooonan  nponooonoo oonooooaoo onononeonoo o nno oonnnonoonnonoonnooonnnoonnnnnnnnonnnnononooononnennonnnoonoonoooooooon oonoooonoonooooooonn"
+},
+"39108": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Schilliger",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Leistungsgruppe 2: Ausländer",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   ooonon nnoeoonn   ooooonoonoonno   nnnnnoennnnonnnno-onnnonnnnn ooonoooooooonon  nponooonoo oon-ooonoo onononeonoo o nno oonnnonoannonoonnooonnnoonnnnnnnnonnnnononooononnennoonnoonoonooooonoon oonoooonoonooooooonn"
+},
+"39109": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit I Gysin Greta",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "EDI / Laufende Ausgaben",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oe   onnooo oeneoooo   nooononoonnoon   oooooneoooonoooon-nooonooooo nnnonnonononooo  opnonnooon nnonnnnonn oononoeaono n ooo nnooononaoononoooonoooonnooooooooooooononooono-ooeoonooo-nonnononononno nnonnnnonnonnnnnnnoo"
+},
+"39110": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit II Wyss",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)\r\n",
+"sujet": "EDI / Laufende Ausgaben",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oe   oonooo oenenooo   oonononoonnoon   oooooneoooonoooon-nooonooooo onnonnononnnooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooononooononoooonoooonnooooooooooooononooono-ooeoonooo-nonnononooonno nnononnonnonnnnnonoo"
+},
+"39111": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Gredig",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Bundesamt für Umwelt / Internationale Kommissionen und Organisationen",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oe   nnnono oonennoo   nnnononoonnoon   oooooneoooonoooon-nooonoooon nnnonnnnnnnnono  opnonnnonn nnonnnnonn nononoenonn n oon nnooononnoononnoonnnooonnoooooooonoooonononnnonooeoonooonnonnonnnnnanno nnonnnnonnonnnnnnnoo"
+},
+"39112": {
+"affaire": "Budget 2026. Supplément II",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Guggisberg (streichen)",
+"objet": "26.042",
+"oui": "Antrag der Mehrheit  gemäss BR)",
+"sujet": "EDA / Humanitäre Aktionen",
+"titre": "Budget 2026. Supplément II",
+"v": "a ne   ooonon nnoeoono   ooooonooaooono   ooonnoennnoonnnno-oanoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonooooanooononoonnnnonnoonnnnonooooooonneonoonnoonoonoooooooon oonoooonoonooooooono"
+},
+"39113": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Pahud",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Behindertengleichstellung und Rassismusbekämpfung",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o ne   ooonon neoeoono   ooooonoooooono   noonnoennnoonnnno-oonoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooononoonnnnonnoonnnnonoooooo-nneonoonn-onoonoooooooon oonoooonoonooooooono"
+},
+"39114": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag Funiciello",
+"objet": "26.041",
+"oui": "Antrag der Kommission",
+"sujet": "Eidg. Büro für die Gleichstellung von Mann und Frau\r\nFunktionsaufwand",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oe   nnnono oenennoo   nnnnnonnonnoon   oooooneoooonoooon-nooonooooa nnnonnonnnnnono  opnonnnonn nnonnnnonn nononoenonn n aon nnooononnaononnoonnnooonnoooooooonoooonononnno-ooeoonaooononnonnnnnanno nnonnnnonnonnnnnnnoo"
+},
+"39115": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag des Bundesrates",
+"objet": "26.041",
+"oui": "Antrag der Kommission",
+"sujet": "Massnahmen Gleichstellung Frau/Mann",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   ooonon neoeoono   ooooonoonooono   nnonnoeonnnonnnno-onnoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooononoonnooonanoonnnnonnnonnnnonoooooo-noennoonnoonoonoooooaooo oonoooonoonooooooono"
+},
+"39116": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Farinelli (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Bundesamt für Kultur / Museen, Sammlungen Netzwerk Dritter",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n oe   ooo-oo oeoeooon   ooooonoonoonoo   nnn-ooeooonooooo--ononoonoon ooooooooooooooo  oponooonoo oooooooooo onooo-eonoo o noo oooononoonoonoo-oooooaooonooonoonoooooooonooon-ooenoono-oooooooooooooon ooooooooooooooooooon"
+},
+"39117": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag des Bundesrates",
+"objet": "26.041",
+"oui": "Antrag der Kommission",
+"sujet": "Bundesamt für Kultur / Verständigungsmassnahmen",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   ooonon neoeoono   ooooonoooooono   nn-nnoennnnonnnno-onnoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooononoonnooonanoonnnnoonoonnnnonoooooo-naeonoonnoonoonooooo-oon oonoooonoonooooooono"
+},
+"39118": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Gysin Greta",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "BAG / Entgelte Qualitätsmassnahmen KVG und Quälitätsmassnahmen KVG",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oe   oonooo oeneoooo   oooooonoonnoon   oooooneoooonoooon-nooonooooo onoonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooononooonoooooonoooonnooooooooooooononooono-ooeoonoooononnononoonnno nnononnonnonnnnnonoo"
+},
+"39119": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Pahud (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Programm DigiSanté",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   ooonon neoeoono   ooooononnooono   nnonnoennnnonnnno-onnoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeonoo o ono oonnoonooononoonnooonon-onnnnonnoonnnnonoooooo-nneonoonnoonoonoooooaoon oonoooonoonooooooono"
+},
+"39120": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Pahud (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Bundesamt für Sozialversicherung / Funktionsaufwand",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   ooonon neoeoono   ooooonooaoonno   nnnnnoennnnon-nno-onnnonnnno ooonoooooooonon  npooooonoo oonooooooo ooononeonoo o ono oonnoonooononoonnooonnnoonnnnonnoonnnnonoooooo-nnennoannoonoonooooonoon oonoooonoonooooooono"
+},
+"39121": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag des Bundesrates",
+"objet": "26.041",
+"oui": "Antrag der Kommission",
+"sujet": "Ausserschulische Kinder- und Jugendförderung",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   ooonon neoeoono   ooooonooaoonno   nnnnnoennnnonnnno-onnnonnnno ooonoooooooonon  npooooonoo oonooooooo ooononeonoo o ono oonnoonooononoonnooonnnoonnnnonnoonnnnonoooooo-nnennoonnoonoonoooooooon oonoooonoonooooooono"
+},
+"39123": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit II Dobler Loïc",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Bundesamt für Justiz / Funktionsaufwand",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oe   onnooo oeneoooo   nooooonoonnoon   oooooneoooonoooon-nooonooooo nnnonnonononooo  opnonnooon nnonnnnonn oononoeoono n ooo nnooononaoononoooonoooonnooooooooooooononooono-ooeoonoooononnonnnon-nno nnonnnnonnonnnnnnnoo"
+},
+"39124": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag des Bundesrates",
+"objet": "26.041",
+"oui": "Antrag der Kommission",
+"sujet": "Bundesamt für Sport / Internationale Sportanlässe",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "a ne   aoonon neoeoono   ooooonoooooono   ononnoeonnoonnnno-oonoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooononoonnnnonnoonnnnonoooooo-noeonooonoonoonooooooaoo oonoooonoonooooooono"
+},
+"39125": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Bürgi Roman",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Verteidigung / Leistungsgruppe 2: Ausbildung",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   ooonon neoeoono   ooooonooaooono   aoonnoennnoonnnno-oonoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooononoonnnnonnoonnnnonoooooo-nneonoonnoonoonoooooooon oonoooonoonooooooono"
+},
+"39126": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Guggisberg",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Staatssekretariat für Wirtschaft, Bildung und Forschung  / EU-Forschungsprogramme",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   ooooon neoeoono   ooooonoanooono   nnonnoennnoonnnno-oonoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooononoonnnnonnoonnnnonoooooo-nneonoonnoonoonoooooaoon oonoooonoonooooooono"
+},
+"39127": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Farinelli",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Staatssekretariat für Wirtschaft, Bildung und Forschung  / EU-Forschungsprogramme",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n ne   ooonon neoeoonn   ooooonoonoonno   nnnnnoennnnonnnno-onnnonnnnn ooonoooooooonon  nponooonoo oonooooaoo onononeonoo o nno oonnnonooanonoonnooonnnoonnnnnnnnonnnnononooon-nnennoonnoonoonoooooaoon oonoooonoonooooooonn"
+},
+"39128": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Dobler Loïc",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Staatssekretariat für Wirtschaft, Bildung und Forschung  / Begleitmassnahmen Studiengebühren Abkommen Schweiz EU",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o oe   onnono oeneoooo   nooooonoonnoon   oooooneoooonoooon-nooonooooo nnoonnonononooo  opnonnooon nnonnnnonn oonon-enono n oon n-ooononnoonoooooonooonnnoooonoooooooononoonno-ooeoonoooononnonnnonanno nnonnnnonnonnnnnnnoo"
+},
+"39129": {
+"affaire": "Budget 2026. Supplément II",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit I Kälin",
+"objet": "26.042",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Bundesamt für Energie / Einlage Netzzuschlagsfonds",
+"titre": "Budget 2026. Supplément II",
+"v": "o -e   oonooo oeneooo-   oooooonoonno-n   ooo--neoooonooo-nonooo-ooooo onoonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooonon-oonoooooonoooonnooooooooooooononoo-nooooeoonoooono-nononoo-nno nnonon-onnonnnnnonoo"
+},
+"39130": {
+"affaire": "Budget 2026. Supplément II",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit II Gysin Greta",
+"objet": "26.042",
+"oui": "Antrag der Mehrheit\r\n",
+"sujet": "Bundesamt für Energie / Einlage Netzzuschlagsfonds",
+"titre": "Budget 2026. Supplément II",
+"v": "o -e   oonooo oeneooo-   oooooonoonnoon   ooo--neoooonooo-nonooo-ooooo onnonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooonon-oononoooonoooonnooooooooooooononoo-nooooeoonoooono-nononoo-nno nnonon-onnonnnnnonoo"
+},
+"39131": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Gysin Greta",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Bundesamt für Meteorologie und Klimatologie / Funktionsaufwand",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   onnooo oeneooo-   nooooonoonnoon   ooo--neoooonooo-nonooo-ooooo nnnonnonononooo  opnonnooon nnonnnnonn oononoeoono n ooo nnooonon-oononoooonoooonnooooooooooooononoo-nooooeoonoooono-nononon-nno nnonnn-onnonnnnnnnoo"
+},
+"39132": {
+"affaire": "Budget 2026. Supplément II",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Wyss",
+"objet": "26.042",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Bundesamt für Meteorologie und Klimatologie / Funktionsaufwand",
+"titre": "Budget 2026. Supplément II",
+"v": "o -e   onnooo oeneooo-   nooooonoonnoon   ooo--neoooonooo-nonooo-ooooo nnoonnonononooo  opnonnooon nnonnnnonn oononoeoono n ooo nnooonon-oonoooooonoooonnooooooooooooononoo-nooooeoonoooono-nononon-nno nnonnn-onnonnnnnnnoo"
+},
+"39133": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Andrey",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Bundesamt für Verkehr / Regionaler Personenverkehr",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   onno-o oeneooo-   naoooonoonnoon   ooo--neoooonooo-nonooo-ooooo nnnonnonononooo  opnonnooon nnonnnnonn oononoe-ono n ooa nnooonon-oononoooonnooonnooooooooooooononoo-nooooeoonooonno-nononon-nno nnonnn-onnonnnnnnnoo"
+},
+"39134": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit I Pahud (gemäss BR)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit ",
+"sujet": "Bundesamt für Verkehr / Einlage Bahninfrastrukturfonds",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   ooonon neoeoon-   ooooonoooooono   noo--oennnoonnn-onoono-nnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooononoonnnnonnoonnnnonooo-ooonneonoonnoon-onooooo-oon oonooo-noonooooooono"
+},
+"39135": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Ablehnung des Antrages der Minderheit II Pahud",
+"objet": "26.041",
+"oui": "Zustimmung zum Antrag der Minderheit II Pahud",
+"sujet": "Bundesamt für Verkehr / Einlage Bahninfrastrukturfonds",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n -e   nnnono oenenno-   nnnnnonnnnnnon   onn--neooonnooo-nonnon-oooon nnnonnnnnnnnono  opnnnnnnnn nnonnnnnnn nnnonoennnn n non nnoonnonnnonnnnoonnnononnoooonoonnoooononnn-nnnooenonnoonno-nonnnnn-nno nnonnn-onnonnnnnnnon"
+},
+"39136": {
+"affaire": "Budget 2026. Supplément II",
+"date": "2026-12-03",
+"non": "Antrag des Bundesrates",
+"objet": "26.042",
+"oui": "Antrag der Mehrheit",
+"sujet": "Bundesamt für Verkehr / Einlage Bahninfrastrukturfonds",
+"titre": "Budget 2026. Supplément II",
+"v": "o -e   ooo-on neoeoon-   ooooonoooooooo   ooo--oeooooonnn-o-oono-noono ooonoooooooooo-  opoooooooo oonooooooo ooononeoooo o ooo oonooooooo-oooo-oooooonoonoooonnooooooooooo-oooooeoooo-oooo-ooooooooooo oooooo-noonooooooono"
+},
+"39137": {
+"affaire": "Budget 2026. Supplément II",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Wyss",
+"objet": "26.042",
+"oui": "Antrag der Mehrheit",
+"sujet": "Bundesamt für Verkehr / Einlage Bahninfrastrukturfonds",
+"titre": "Budget 2026. Supplément II",
+"v": "n -e   onnooo oeneooo-   nooooononnnnon   oon--neooonnooo-nonoon-oooon nnoonnonononooo  opnnnnonon nnonnnnonn onnonoeanno n ooo nnoonnonnnonoooooonooaonnoooonoonooooononno-nnoooenonoooono-nononononno nnonnn-onnonnnnnnnon"
+},
+"39138": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Pahud",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Bundesamt für Zivilluftfahrt / Umweltschutzmassnahmen",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n -e   ooonon neoeoon-   ooooonoooooono   nno--oennnnonnn-ononno-nnnno ooonoooooooonon  npooooonoo oonooooooo ooononeonoo o ono oonnoonooononoonnooononoonnnnnnnoonnnnonooo-ooonneonoonnoon-onoooooaoon oonooo-noonooooooono"
+},
+"39139": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Dobler Loïc",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Bundesamt für Energie /Funktionsaufwand (Globalbudget) und Progrsmm Energie Schweiz",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   onnooo oeneooo-   nooononoonnoon   ooo--neoooonooo-nonooo-ooooo nnnonnanononooo  opnonnooon nnonnnnonn nononoeoono n ooo nnooononnoononoooonoooonnooooooooooooononoo-nooooeoonoooono-nononononno nnonnn-onnonnnnnnnoo"
+},
+"39141": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Kälin",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Bundesamt für Energie / Gebäudeförderung und erneuerbare Energien",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   onnooo oeneooo-   nnoononoonnoon   ooo--neoooonooo-nonooo-ooooo nnnonnanononooo  opnonnooon nnonnnnonn nononoeoono n ooo nnooononnoononoooonoooonnooooooooooooononoo-nooooeoonoooono-nonononanno nnonnn-onnonnnnnnnoo"
+},
+"39142": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Gredig",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Bundesamt für Energie / Technologie Transfer",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   onnooo oeneooo-   nooooonoonnoon   ooo--neoooonooo-nonooonooooo nnnonnonononooo  opnonnooon nnonnnnonn oononoeoono n ooo nnooononnoononoooonoooonnooooooooooooononoo-nooooeoonoooono-nononononno nnonnn-onnonnnnnnnoo"
+},
+"39144": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Gredig",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Bundesamt für Umwelt / Umwelttechnologie",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   onnooo oeneooo-   nnoooonoonnoon   ooo--neoooonooo-nonooonooooo nnnonnonononooo  opnonnooon nnonnnnonn oononoeoono n ooo nnooononnoononoooonoooonnooooooooooooononoo-nooooeoonoooono-nononononno nnonnn-onnonnnnnnnoo"
+},
+"39145": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Ablehnung des Antrages der Minderheit I Dobler Loïc",
+"objet": "26.041",
+"oui": "Zustimmung zum Antrag der Minderheit I Dobler Loïc",
+"sujet": "Bundesamt für Umwelt / Natur und Landschaft",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n -e   no-nnn neoennn-   onnnononnoonno   nnn--oennnnonnn-ononnnonnnnn ooonoononononnn  nponoonnno oonoooonoo nnononennon o nnn oonnnonoonnononnnnonnnnoonnnnnnnnnnnnnononn-onnnnennonnnnon-onononoaoon oonooo-noonooooooonn"
+},
+"39146": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Ablehnung des Antrages der Minderheit II Gysin Greta ",
+"objet": "26.041",
+"oui": "Zustimmung zum Antrag der Minderheit II Gysin Greta",
+"sujet": "Bundesamt für Umwelt / Natur und Landschaft",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n -e   noonnn neoennn-   oonnanonnoonno   -nn-noennnnonnn-ononnnonnnnn ooanoononononnn  nponoonnno oonoooonoo nnononennon o nnn oonnnonoonnonon-nnonnnnoonnnnnnnnnnnnnononn-onnnnennonnnnon-onon-nonoon oonooo-noonooooooonn"
+},
+"39147": {
+"affaire": "Budget 2026. Supplément II",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Gredig",
+"objet": "26.042",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Bundesamt für Umwelt / Natur und Landschaft",
+"titre": "Budget 2026. Supplément II",
+"v": "o -e   onnooo oeneooo-   nnooaonoonnoon   ooo-oneoooonooo-nonooonooooo nnnonnonononooo  opnonnooon nnonnnnonn oononoeoono n ooo nnooononnoononoooonoooonnooooooooooooononoo-nooooeoonoooono-nononononno nnonnn-onnonnnnnnnoo"
+},
+"39148": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit II Gysin Greta",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Bundesamt für Umwelt / Revitalisierung",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   -nnooo oeneooo-   nnoooonoonnoon   ooo-oneoooonooo-nonooonooooo nnnonnonononooo  opnonnooon nnonnnnonn oononoeoono n ooo nnooononnoononoooonoooonnooooooooooooononoo-nooooeoonoooono-nononononno nnonnn-onnonnnnnnnoo"
+},
+"39149": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Wyss",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Bundesamt für Umwelt / Klimaanpassungsprojekte",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   onnooo oeneooo-   naoooonoonnoon   ooo-oneoooonooo-nonooonooooo nnnonnonononooo  opnonnooon nnonnnnonn oononoeoono n ooo nnooononnoononoooonoooonnooooooooooooononoo-nooooeoonoooono-nononononno nnonnn-onnonnnnnnnoo"
+},
+"39150": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Schilliger",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Bundesamt für Polizei / Funktionsaufwand",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n -e   ooonon neoeo-n-   ooooonoonoonno   nnn-noennnnonnn-ononnnonnnnn ooono-oooooonon  nponooonoo oonoooonoo onononeonoo o nno oon-nonoonnonoonnooonnnoonnnnnnnnonnnnonono-ononnennonnnoon-onooooo-oon oonooo-naonooooooonn"
+},
+"39151": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Schilliger",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Bundesamt für Polizei / Übrige Abgeltungen an Kantone und nationale Organisationen",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n -e   ooonon neoeo-n-   ooooonoonoonno   nnn-noennnnonnn-ononnnonnnna ooonoooooooonon  nponooonoo oonoooonoo onononeonoo o nno oonnnonoonnonoonnooonnnoonnnnnnnnonnnnonono-ononnennonnnoon-onooooonoon oonooo-noonooooooonn"
+},
+"39152": {
+"affaire": "Budget 2026. Supplément II",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Sollberger",
+"objet": "26.042",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Bundesamt für Polizei / Ausserordentliche Schutzaufgaben Kantone und Städte",
+"titre": "Budget 2026. Supplément II",
+"v": "o -e   ooonon neoeo-n-   ooooonoooooono   noo-noennnoonnn-onoonoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooononoonnnnonnoonnnnonooo-ooonneonoonnoon-onooooo-oon oonooo-noonooooooono"
+},
+"39153": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag Wyss",
+"objet": "26.041",
+"oui": "VBS / Sammelpositionen Armeeausgaben und Einlage Rüstungsfonds",
+"sujet": "VBS / Sammelpositionen Armeeausgaben und Einlage Rüstungsfonds",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n -e   nnonnn neoen-n-   nnnnnnonnoonno   non-noennnnonnn-ononnnonnnnn nonnoononononnn  npononnnno oonoooonoo nnononennon n nnn oonnnononnnonnnnnnonnnnoonnnnnnnnnnnnnononn-onnnnennonnnnon-onononnnoon oonono-noonooooononn"
+},
+"39154": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Funiciello\r\nAntrag Wyss",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "VBS / Sammelpositionen Armeeausgaben und Einlage Rüstungsfonds",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   oonooo oeneo-o-   oooooonoonnoon   ooo-one-ooono-o-nonooonooooo onoonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooononooonoooooonoooonnooooooooooooononoo-nooooeoonoooono-nononooonno nnonon-onnonnnnnonoo"
+},
+"39155": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Bürgi Roman",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Bundesamt für Bevölkerungsschutz / Mitgliederbeitrag EU-Katastrophenschutzverfahren",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   ooonon neoeo-n-   ooooonoooooono   noo-noennnoonnn-onoonoonnnno ooonoooooooonon  npoooooooo oonooooooo ooononeoooo o ono oonnoonooonoooonnooononoonnnnonnoonnnnonooo-ooonneonoonnoon-onoooooaoon oonooo-noonooooooono"
+},
+"39156": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag des Bundesrates",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit",
+"sujet": "Verteidigung / Funktionsaufwand",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   oooooo oeoeo-o-   oooooooooooooo   ooo-ooeoooooooo-oooooooooooo ooooooooooooooo  opoooooooo oooooooooo ooooooeoooo o ooo oooooo-ooooooooooaooooooooooooooooooooooooo-oooooeooooooooo-ooooooooooo oooooo-ooooooooooooo"
+},
+"39157": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit II Dobler Loïc",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Verteidigung / Funktionsaufwand",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   onnooo oeneo-o-   nooooonoonnoon   ooo-oneoooonooo-nonooonooooo nnoonnonononooo  opnonnooon nnonnnnonn oononoeoono n ooo nnooononnoonoooooonoooonnooooooooooooononoo-nooooeoonoooono-nononononno nnonnn-onnonnnnnnnoo"
+},
+"39158": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Ablehnung des Antrages der Minderheit I Funiciello",
+"objet": "26.041",
+"oui": "Zustimmung zum Antrag der Minderheit I Funiciello",
+"sujet": "Verteidigung / Funktionsaufwand",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n -e   noonnn neoen-n-   onnnnnonnoonno   nnn-noennnnonnn-ononnnonnnnn oonnoononononnn  nponoonnno oonoooonoo nnononennon o nnn oonnno-oannonnnnnnonnnnoonnnnnnnnnnnnnononn-onnnnennonnnnon-ononononoon oonooo-noonoaooooonn"
+},
+"39159": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit I Andrey",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (gemäss BR)",
+"sujet": "Verteidigung / Rüstungsaufwand und -investitionen",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   oonooo oeneo-o-   oooooonoonnoon   ooo-oneoooonooo-nonooonooooo onoonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnooononooonoooooonoooonnooooooooooooononoo-nooooeoonoooono-nononooonno nnonon-onnonnnnnonoo"
+},
+"39160": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit II Kälin",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit\r\n",
+"sujet": "Verteidigung / Rüstungsaufwand und -investitionen",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   onnooo oeneo-o-   nooooonoonnoon   ooo-oneoooonooo-nonooonooooo nnnonnonononooo  opnonnooon nnonnnnonn oononoeoono n ooo nnooononnoononoooonoooonnooooooooooooononoo-nooooeoonoooono-nononononno nnonnn-onnonnnnnnnoo"
+},
+"39161": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Ablehnung des Art. 4",
+"objet": "26.041",
+"oui": "Zustimmung zu Art. 4 nach der Regel über die Ausgabenbremse",
+"sujet": "Art. 4 - Abstimmung über die Ausgabenbremse",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   ooonon neoeo-n-   ooooonoooooono   noo-aoennnoonnn-onoonoonnnno ooonoooooooonon  nooooooooo oonooaoooo ooononeoooo o ono oonnoonooonoooonnooononoonannonnoonnnnonooo-ooonneonoonnoon-onooooooooa oonooo-naonooooooono"
+},
+"39162": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Kaufmann (Annahme der Vorlage)",
+"objet": "26.041",
+"oui": "Antrag der Mehrheit (Ablehnung der Vorlage)",
+"sujet": "Vote sur l'ensemble",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "n -e   nnoono oeoen-o-   nnnnnoonnoonoo   onn-noeooonoooo-ooononooooon nonooonononoono  opononnnno ooooooonoo nnooooennon n non oooanooonnoonnnaonononooooaoonoonnooooooonn-onnooenaonoonoa-ooononnaooa oooono-ooooooooonoon"
+},
+"39163": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Ablehnung der Vorlage",
+"objet": "26.041",
+"oui": "Annahme der Vorlage",
+"sujet": "Vote sur l'ensemble",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   oonnon neneo-n-   ooooonnoon-onn   noo-onenn-onnnn-nnnononnnnno ononnnonononnon  npnonoooon nnnnnnnonn oonnnneoono o ono nnnaon-noonnoooanonononnnnannonnoonnnnnnnoo-noonneoanonnonn-nnnonooanna nnnnon-nnnnnnn-nonno"
+},
+"39164": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Ablehnung der Vorlage",
+"objet": "26.041",
+"oui": "Annahme der Vorlage",
+"sujet": "Vote sur l'ensemble",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   -ooooo oeoeo-o-   oooooooooooooo   ooo-ooeoo-oooon-oooooooooooo ooooooooooooooo  opoooooooo oooooooooo ooooooeoooo o ooo ooooooooooooooooooooooooooooooaooooonoooooo-oooooeooooooooo-ooooooooooo oooooo-ooooooo-ooooo"
+},
+"39165": {
+"affaire": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"date": "2026-12-03",
+"non": "Ablehnung der Vorlage",
+"objet": "26.041",
+"oui": "Annahme der Vorlage",
+"sujet": "Vote sur l'ensemble",
+"titre": "Budget 2027 assorti du plan intégré des tâches et des finances 2028-2030",
+"v": "o -e   -ooooo oeoeo-o-   oooooooooooooo   ooo-ooeoo-ooooo-oooooooooooo ooooooooooo-ooo  opoooooooo oooooooooo ooooooeo-oo o ooo ooooooooooooooooooooooooooooooooooooooooooo-oooooeooooooooo-ooooooooooo oooooo-ooooooo-ooooo"
+},
+"39166": {
+"affaire": "Budget 2026. Supplément II",
+"date": "2026-12-03",
+"non": "Ablehnung des Art. 2",
+"objet": "26.042",
+"oui": "Zustimmung zu Art. 2 nach der Regel über die Ausgabenbremse",
+"sujet": "Art. 2 - Abstimmung über die Ausgabenbremse",
+"titre": "Budget 2026. Supplément II",
+"v": "o -e   -ooooo oeoeo-o-   oooooooooooooo   ooo-ooeoo-ooooo-oooooooooooo ooooooooooooooo  oooooooooo oooooooooo ooooooeoooo o ooo ooooooooooooooooooooooooooooooooooooooooooo-oooooeooooooooo-ooooooooooo oooooo-oaooooo-ooooo"
+},
+"39167": {
+"affaire": "Budget 2026. Supplément II",
+"date": "2026-12-03",
+"non": "Ablehnung der Vorlage",
+"objet": "26.042",
+"oui": "Annahme der Vorlage",
+"sujet": "Vote sur l'ensemble",
+"titre": "Budget 2026. Supplément II",
+"v": "o -e   -onooo oeneo-o-   oooooonoonnoon   ooo-oneoo-onooo-nonooonooooo onoonnonononooo  opnonoooon nnonnnnonn oononoeoono o ooo nnoooaonooonoooooonoooonnooooooooooooononoo-nooooeoonoooono-nononooonno nnonon-onnonnn-nonoo"
+},
+"39168": {
+"affaire": "Budget 2026. Supplément II",
+"date": "2026-12-03",
+"non": "Ablehnung der Vorlage",
+"objet": "26.042",
+"oui": "Annahme der Vorlage",
+"sujet": "Vote sur l'ensemble",
+"titre": "Budget 2026. Supplément II",
+"v": "o -e   -ooooo oeoeo-o-   oooooooooooooo   ooo-ooeoo-ooooo-oooooooooooo oooonoo-ooooooo  opoooooooo ooonoooooo oooonoeoooo o ooo oooooaooooooooooooooooooooooooooooooooooooo-oooooeooooooooo-ooooooooooo oooooo-oo-oooo-ooooo"
+},
+"39169": {
+"affaire": "Budget 2026. Supplément II",
+"date": "2026-12-03",
+"non": "Ablehnung der Vorlage",
+"objet": "26.042",
+"oui": "Annahme der Vorlage",
+"sujet": "Vote sur l'ensemble",
+"titre": "Budget 2026. Supplément II",
+"v": "o -e   -ooooo oeoeo-o-   oooooooooooooo   ooo-ooeoo-ooooo-oooooooooooo ooooooooooooooo  opoooooooo oooooooooo ooooooeoooo o ooo ooooooooooooooooooooooooooooooooooooooooooo-oooooeooooooooo-ooooooooooo oooooo-ooooooo-ooooo"
+},
+"39171": {
+"affaire": "Crédits d'engagement pour les manifestations sportives internationales 2027 à 2029 et prolongation de la contraction des engagements pour des installations sportives d'importance nationale 2022 à 2027 (Cisin 5)",
+"date": "2026-12-03",
+"non": "Ablehnung des Artikels 1",
+"objet": "26.053",
+"oui": "Zustimmung zu Art. 1 nach der regel über die Ausgabenbremse",
+"sujet": "Art. 1 - Ausgabenbremse",
+"titre": "Arrêté fédéral concernant les crédits d’engagement destinés à soutenir les manifestations sportives internationales pendant les années 2027 à 2029",
+"v": "o -e   --oo-- -o-eo--o   ----oooo--oo--   oo--o-eo--ooo--oo---oooo-ooo oooo--ooooooo--  -oooooo-o- o-oooooooo ooo--oeo-o- o -oo oooooo-o-----oooooooo--oooooooooooo-o--oooo-oo--oe-oooo--ooooooooo--o-o oo-oo--ooooooooooooo"
+},
+"39173": {
+"affaire": "Arrêté fédéral concernant le soutien apporté à la candidature, à la préparation et à la réalisation des Jeux olympiques et paralympiques d’hiver 2038",
+"date": "2026-12-03",
+"non": "Antrag der Minderheit Prelicz-Huber",
+"objet": "26.054",
+"oui": "Antrag der Mehrheit",
+"sujet": "Art. 2 Bst. hbis",
+"titre": "Arrêté fédéral concernant le soutien apporté à la candidature, à la préparation et à la réalisation des Jeux olympiques et paralympiques d’hiver 2038",
+"v": "o oe   oonoo- -oneoo-o   --ooaonoo-noo-   ooooo-eoooonoo-on---oonooooo onaonnonononooo  opnonoo-o- nno-nnnonn oononoeoon- o ooo nnooon-n-oo-oaoooonoo--nnoooooooooooo-nonooono-ooeoonoo--nonaonono-onno nnono-nonnonnnnnanoo"
+},
+"39174": {
+"affaire": "Loi sur les épizooties. Modification",
+"date": "2026-12-03",
+"non": "Ablehnung der Vorlage",
+"objet": "26.046",
+"oui": "Annahme der Vorlage",
+"sujet": "Vote sur l'ensemble",
+"titre": "Loi sur les épizooties (LFE)",
+"v": "o -e   ooo-oo oeoeooo-   oooooooooooooo   o-o-ooeoooooooo-oooooo-ooooo ooooooooooooooo  opoooooooo oooo-ooooo ooooooeoooo o ooo ooooooooooo-oooooooooo-oooooooooooooooooooo-oooooeooooooooo-oooooo-oooo oooooo-ooooooooooooo"
+},
+"39175": {
+"affaire": "Loi fédérale sur les étrangers et l’intégration (Promotion de l'activité lucrative des personnes bénéficiant d'une protection provisoire et facilitation de l'admission des ressortissants d'États tiers formés en Suisse). Modification",
+"date": "2026-12-07",
+"non": "Antrag der Minderheit I Tschopp (festhalten)",
+"objet": "26.045",
+"oui": "Antrag der Mehrheit",
+"sujet": "Art. 21 Abs. 3",
+"titre": "Loi fédérale sur les étrangers et l’intégration (LEI) (Promotion de l’activité lucrative des personnes bénéficiant d’une protection provisoire et facilitation de l’admission des ressortissants d’États tiers formés en Suisse)",
+"v": "o oo   o-nooo oo-eoo-o   oooooonoonnoon   -eoo-neoooonoooononooonooooo ono-nnonononooo  opnonoo-on nnonnnnonn oonononoono o ooo nnoo nonooonoooooonoooonnooo-oooo-oooononooonooooeoonoooononnononoooeno nnonon-onnonnnnnonooo"
+},
+"39176": {
+"affaire": "Loi fédérale sur les étrangers et l’intégration (Promotion de l'activité lucrative des personnes bénéficiant d'une protection provisoire et facilitation de l'admission des ressortissants d'États tiers formés en Suisse). Modification",
+"date": "2026-12-07",
+"non": "Antrag der Minderheit II Riner (=streichen =gemäss geltendem Recht)",
+"objet": "26.045",
+"oui": "Antrag der Mehrheit\r\n",
+"sujet": "Art. 21 Abs. 3",
+"titre": "Loi fédérale sur les étrangers et l’intégration (LEI) (Promotion de l’activité lucrative des personnes bénéficiant d’une protection provisoire et facilitation de l’admission des ressortissants d’États tiers formés en Suisse)",
+"v": "o nn   o-onon nnoeoono   ooooonoooooono   -eon-oennnoonnnnonoonoonnnno ooo-oooooooonon  npooooo-oo oonooooooo ooononooooo o ono oonn onooonoooonnooononoonnn-onno-nnnnonooooooonneonoonnoonoonoooooaeon oonooo-noonooooooonoo"
 }
 },
 "version": 2
